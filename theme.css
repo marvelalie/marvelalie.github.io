@@ -693,3 +693,48 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .mb-base span { position: absolute; top: 0; left: 50%; width: 90px; height: 6px; margin-left: -45px; border-radius: 0 0 8px 8px; background: #b5b5bc; }
 @media (max-width: 600px) { .dg-browser.macbook { margin-right: 0 !important; } .mb-base { margin: 0 -14px; } }
 .hero-v .hero-bottom { gap: 18px 28px !important; } .hero-v .hero-grid { padding-left: 12px !important; }
+/* proof grid now holds only the photos */
+.proof-grid { grid-template-columns: 1fr !important; }
+.proof-grid .carousel { max-width: 760px; }
+/* MacBook: realistic proportions */
+.dg-devices { padding-bottom: 40px; }
+.dg-browser.macbook { margin-right: 120px !important; padding: 16px 14px 22px !important; border-radius: 20px 20px 4px 4px !important; }
+.dg-browser.macbook .dg-scroll { height: auto !important; aspect-ratio: 16 / 10; }
+.mb-cam { top: 6px; }
+.mb-base { height: 18px !important; margin: 0 calc(120px - 7%) 0 -7% !important; border-radius: 2px 2px 18px 18px !important; background: linear-gradient(#f1f1f4 0%, #d4d4da 45%, #a8a8b0 100%) !important; }
+.mb-base span { width: 18% !important; margin-left: -9% !important; height: 7px !important; background: linear-gradient(#c9c9cf, #b3b3ba) !important; }
+.dg-phone { bottom: 0 !important; }
+@media (max-width: 600px) { .mb-base { margin: 0 -5% !important; } }
+/* IG phone: normal iPhone proportions, whole grid still visible */
+.igp-one .ig-phone { width: 290px !important; height: 628px !important; overflow: hidden; padding-top: 28px !important; border-radius: 40px !important; }
+.igp-one .ig-top { padding: 4px 14px 2px !important; font-size: 13px !important; }
+.igp-one .ig-prof { padding: 4px 14px 2px !important; }
+.igp-one .ig-av { width: 50px !important; height: 50px !important; }
+.igp-one .ig-stats b { font-size: 11.5px !important; }
+.igp-one .ig-stats span { font-size: 8.5px !important; }
+.igp-one .ig-bio { padding: 3px 14px 5px !important; font-size: 8.5px !important; }
+.igp-one .ig-btns { padding: 0 14px 6px !important; }
+.igp-one .ig-btns span { padding: 4px 0 !important; font-size: 8.5px !important; }
+.igp-one .ig-hls { padding: 2px 14px 6px !important; gap: 10px !important; }
+.igp-one .ig-hl i { width: 34px !important; height: 34px !important; }
+.igp-one .ig-hl { font-size: 7px !important; gap: 2px !important; }
+.igp-one .ig-tabs span { padding: 4px 0 !important; }
+.igp-one .ig-tabs svg { width: 13px !important; height: 13px !important; }
+/* website project: devices get a full-width row */
+.proj-digital .dg-top { grid-template-columns: 1fr !important; gap: 36px !important; }
+.proj-digital .dg-text { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 0 48px; max-width: none; }
+.proj-digital .dg-text > .label, .proj-digital .dg-text > h3 { grid-column: 1 / -1; }
+.proj-digital .dg-text > .dg-meta { grid-column: 1; align-self: start; }
+.proj-digital .dg-text > .dg-story { grid-column: 2; grid-row: 3 / span 2; }
+.proj-digital .dg-text > .programme-link { grid-column: 1; align-self: start; }
+.proj-digital .dg-devices { max-width: 860px; margin: 0 auto; width: 100%; padding-bottom: 30px; }
+.proj-digital .dg-browser.macbook { margin-right: 150px !important; }
+.proj-digital .mb-base { margin: 0 calc(150px - 6%) 0 -6% !important; }
+.proj-digital .dg-phone { width: 200px !important; right: 0; bottom: 30px !important; }
+.proj-digital .sd { height: 400px !important; }
+.proj-digital .dg-hint { padding-right: 230px; }
+@media (max-width: 860px) {
+  .proj-digital .dg-text { grid-template-columns: 1fr; }
+  .proj-digital .dg-text > * { grid-column: 1 !important; grid-row: auto !important; }
+}
+@media (max-width: 600px) { .proj-digital .dg-browser.macbook { margin-right: 0 !important; } .proj-digital .mb-base { margin: 0 -5% !important; } .proj-digital .dg-hint { padding-right: 0; } }
