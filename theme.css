@@ -628,3 +628,18 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .launch-film .launch-video { max-width: 760px; margin-top: 10px; }
 #hero-name { font-size: clamp(3.8rem, 11vw, 10rem) !important; line-height: .92 !important; }
 .job-body .launch-film { margin-top: 20px; }
+
+/* ===== v15: neat feed concepts ===== */
+.feed-tabs { display: flex; gap: 6px; margin-bottom: 16px; }
+.feed-tabs button { font: inherit; font-size: .82rem; font-weight: 600; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: #45425a; cursor: pointer; transition: all .2s; }
+.feed-tabs button:hover { border-color: var(--indigo); color: var(--indigo); }
+.feed-tabs button.on { background: var(--ink); border-color: var(--ink); color: #fff; }
+.igp-one { margin: 0; }
+.igp-one .ig-phone { height: 560px; display: flex; flex-direction: column; margin: 0; }
+.ig-grid { flex: 1; overflow-y: auto; scrollbar-width: none; }
+.ig-grid::-webkit-scrollbar { display: none; }
+.ig-grid img { display: block; width: 100%; }
+.igp-one { transition: opacity .22s; }
+.igp-one.swap { opacity: .25; }
+.feed-cap { margin-top: 12px; font-size: .88rem; color: #6b6880; }
+.proj-cars { align-items: start; }
