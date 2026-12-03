@@ -720,21 +720,29 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .igp-one .ig-hl { font-size: 7px !important; gap: 2px !important; }
 .igp-one .ig-tabs span { padding: 4px 0 !important; }
 .igp-one .ig-tabs svg { width: 13px !important; height: 13px !important; }
-/* website project: devices get a full-width row */
-.proj-digital .dg-top { grid-template-columns: 1fr !important; gap: 36px !important; }
-.proj-digital .dg-text { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 0 48px; max-width: none; }
-.proj-digital .dg-text > .label, .proj-digital .dg-text > h3 { grid-column: 1 / -1; }
-.proj-digital .dg-text > .dg-meta { grid-column: 1; align-self: start; }
-.proj-digital .dg-text > .dg-story { grid-column: 2; grid-row: 3 / span 2; }
-.proj-digital .dg-text > .programme-link { grid-column: 1; align-self: start; }
-.proj-digital .dg-devices { max-width: 860px; margin: 0 auto; width: 100%; padding-bottom: 30px; }
-.proj-digital .dg-browser.macbook { margin-right: 150px !important; }
-.proj-digital .mb-base { margin: 0 calc(150px - 6%) 0 -6% !important; }
-.proj-digital .dg-phone { width: 200px !important; right: 0; bottom: 30px !important; }
-.proj-digital .sd { height: 400px !important; }
-.proj-digital .dg-hint { padding-right: 230px; }
-@media (max-width: 860px) {
-  .proj-digital .dg-text { grid-template-columns: 1fr; }
-  .proj-digital .dg-text > * { grid-column: 1 !important; grid-row: auto !important; }
-}
-@media (max-width: 600px) { .proj-digital .dg-browser.macbook { margin-right: 0 !important; } .proj-digital .mb-base { margin: 0 -5% !important; } .proj-digital .dg-hint { padding-right: 0; } }
+
+/* website project: text left, devices right (compact) */
+.proj-digital .dg-top { grid-template-columns: minmax(0,1fr) minmax(0,1.15fr) !important; gap: 40px !important; }
+.proj-digital .dg-browser.macbook { margin-right: 70px !important; padding: 12px 10px 16px !important; border-radius: 16px 16px 4px 4px !important; }
+.proj-digital .mb-cam { top: 4px; width: 5px; height: 5px; margin-left: -2.5px; }
+.proj-digital .mb-base { height: 13px !important; margin: 0 calc(70px - 6%) 0 -6% !important; }
+.proj-digital .dg-phone { width: 128px !important; bottom: 24px !important; border-radius: 22px !important; padding: 4px !important; }
+.proj-digital .sd { height: 262px !important; zoom: .72; height: 364px !important; }
+.proj-digital .dg-hint { padding-right: 140px; font-size: .74rem; }
+@media (max-width: 900px) { .proj-digital .dg-top { grid-template-columns: 1fr !important; } }
+/* Chain of Events proof: photos and guide side by side, smaller */
+.proof-grid { grid-template-columns: 1fr !important; }
+.proof .carousel { max-width: 560px; }
+/* Instagram phone: smaller, same full grid */
+.igp-one .ig-phone { zoom: .82; }
+/* Mercure role steps shown directly */
+.role-inline { margin-top: 22px; grid-column: 1 / -1; }
+.role-inline ol { grid-template-columns: repeat(4, minmax(0,1fr)) !important; }
+@media (max-width: 700px) { .role-inline ol { grid-template-columns: 1fr 1fr !important; } }
+.job .proof { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,1fr); gap: 22px 28px; align-items: start; }
+.job .proof > .label, .job .proof > .links { grid-column: 1 / -1; }
+.job .proof .proof-grid, .job .proof .guide { margin: 0 !important; }
+.job .proof .carousel { max-width: none; }
+.job .proof .guide-pages { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 10px !important; }
+.job .proof .guide-pages img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 10px 24px -18px rgba(29,27,47,.5); }
+@media (max-width: 800px) { .job .proof { grid-template-columns: 1fr; } }
