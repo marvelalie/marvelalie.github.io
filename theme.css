@@ -665,3 +665,20 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .hero-v .hero-bottom .hero-line { margin: 0 !important; padding: 0 !important; line-height: 1.4 !important; }
 .hero-v .hero-bottom .hero-cta { margin: 0 !important; padding: 0 !important; display: flex; gap: 12px; align-items: center; }
 .hero-v .hero-cta .btn { padding: 12px 22px !important; font-size: .95rem; }
+/* phones: no status bar, notch only */
+.app-phone, .ig-phone { padding-top: 30px !important; }
+.sd { padding-top: 34px !important; }
+/* launch highlights column */
+.job-body:has(.launch-film) { grid-template-columns: minmax(0,1fr) 320px !important; }
+.launch-film .label { margin-bottom: 12px; display: block; }
+.lh-card { display: block; background: #f8f7fc; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; transition: transform .3s cubic-bezier(.22,1,.36,1), box-shadow .3s; }
+.lh-card + .lh-card { margin-top: 12px; }
+.lh-card .launch-video { margin: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
+.lh-meta, .lh-row { display: flex; align-items: center; gap: 14px; padding: 14px 16px; text-decoration: none; color: inherit; }
+.lh-meta b, .lh-row b { display: block; font-size: .92rem; font-weight: 600; color: var(--ink); }
+.lh-meta span, .lh-row span { display: block; font-size: .8rem; color: #6b6880; margin-top: 1px; }
+.lh-logo { width: 54px; height: auto; flex: none; filter: brightness(0) !important; opacity: .8 !important; }
+.lh-logo.lh-seg { width: 46px; }
+.lh-row i { margin-left: auto; font-style: normal; color: var(--indigo); font-weight: 600; transition: transform .3s; }
+.lh-row:hover { transform: translateY(-3px); box-shadow: 0 18px 34px -26px rgba(29,27,47,.5); }
+.lh-row:hover i { transform: translate(3px,-3px); }
