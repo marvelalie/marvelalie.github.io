@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Archivo:wght@500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=11">
-<link rel="stylesheet" href="theme.css?v=6">
+<link rel="stylesheet" href="theme.css?v=8">
 </head>
 <body>
 
@@ -60,6 +60,8 @@
   <symbol id="t-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
   <symbol id="t-pin" viewBox="0 0 24 24"><path d="M12 2.5c-3.9 0-7 3-7 6.9 0 5.1 7 12.1 7 12.1s7-7 7-12.1c0-3.9-3.1-6.9-7-6.9z" fill="currentColor"/><circle cx="12" cy="9.4" r="2.6" style="fill:#fff"/></symbol>
   <symbol id="t-ai" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4.5" fill="currentColor"/><text x="12" y="16.2" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.5" font-weight="700" style="fill:#fff">AI</text></symbol>
+  <symbol id="si-openai" viewBox="0 0 24 24"></symbol>
+  <symbol id="si-claude" viewBox="0 0 24 24"><path fill="#D97757" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></symbol>
 </svg>
 
 <header class="nav" id="nav">
@@ -67,9 +69,10 @@
     <a class="sig" href="#top" aria-label="Back to top">Portfolio</a>
     <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
     <nav class="menu" id="menu">
+      <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
-      <a href="#about">About</a>
+      <a href="#education">Education</a>
       <a href="#contact">Contact</a>
       <span class="menu-sep" aria-hidden="true"></span>
       <a class="icon-btn" href="https://www.linkedin.com/in/marvelarusly/" target="_blank" rel="noopener" aria-label="LinkedIn" data-goatcounter-click="click-linkedin"><svg><use href="#si-linkedin"/></svg><span class="icon-label">LinkedIn</span></a>
@@ -87,19 +90,25 @@
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="role hx" style="--d:0">Marketing · Communications · Events</p>
-        <h1 id="hero-name"><span class="hw"><span style="--d:1">Marvela</span></span> <span class="hw"><span style="--d:2">Rusly<span class="dot">.</span></span></span></h1>
-        <div class="hero-bottom"><p class="hero-line hx" style="--d:3">Marketing and communications across <span class="hl">events</span>, <span class="hl">PR</span>, <span class="hl">social media</span> and <span class="hl">digital</span>.</p>
+        <h1 id="hero-name" aria-label="Marvela Rusly"><span class="nw" aria-hidden="true"><span class="ch" style="--c:0">M</span><span class="ch" style="--c:1">a</span><span class="ch" style="--c:2">r</span><span class="ch" style="--c:3">v</span><span class="ch" style="--c:4">e</span><span class="ch" style="--c:5">l</span><span class="ch" style="--c:6">a</span></span> <span class="nw" aria-hidden="true"><span class="ch" style="--c:7">R</span><span class="ch" style="--c:8">u</span><span class="ch" style="--c:9">s</span><span class="ch" style="--c:10">l</span><span class="ch" style="--c:11">y</span><span class="ch dot" style="--c:12">.</span></span></h1>
+        <div class="hero-bottom"><p class="hero-line hx" style="--d:3">Marketing and communications for <span class="hl">international events</span>, <span class="hl">PR</span> and <span class="hl">social media</span>.</p>
         <div class="hero-cta hx" style="--d:4">
-          <a class="btn btn-dark" href="#experience">View experience <span aria-hidden="true">↓</span></a>
-          <a class="btn btn-line" href="https://drive.google.com/file/d/1ZQbZl5pigATwOoCZvLQk5r1AhDnB4sYM/view?usp=share_link" target="_blank" rel="noopener" data-goatcounter-click="click-cv-hero">Download CV</a>
+          <a class="btn btn-dark" href="#about">Discover more <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-line" href="#contact">Get in touch</a>
         </div></div>
-        <span class="scroll-cue hx" style="--d:5">Scroll</span>
       </div>
     </div>
-    <div class="hero-band" aria-hidden="true"><div class="band-track"><span>Marketing</span><i>✦</i><span>Communications</span><i>✦</i><span>Events</span><i>✦</i><span>PR &amp; Media</span><i>✦</i><span>Social Media</span><i>✦</i><span>Digital</span><i>✦</i><span>Marketing</span><i>✦</i><span>Communications</span><i>✦</i><span>Events</span><i>✦</i><span>PR &amp; Media</span><i>✦</i><span>Social Media</span><i>✦</i><span>Digital</span><i>✦</i></div></div>
+    <div class="hero-band" aria-hidden="true"><div class="band-track"><span>Marketing</span><i>✦</i><span>Communications</span><i>✦</i><span>Events</span><i>✦</i><span>PR &amp; Media</span><i>✦</i><span>Social Media</span><i>✦</i><span>Brand Content</span><i>✦</i><span>Marketing</span><i>✦</i><span>Communications</span><i>✦</i><span>Events</span><i>✦</i><span>PR &amp; Media</span><i>✦</i><span>Social Media</span><i>✦</i><span>Brand Content</span><i>✦</i></div></div>
   </section>
 
-  <section class="intro wrap" aria-label="What I do">
+  <!-- ABOUT -->
+  <section class="about wrap" id="about">
+    <h2 class="section-title">About</h2>
+    <div class="about-text">
+      <p class="about-lead">Marketing and communications graduate with experience in international events, PR and social media.</p>
+      <p>Most recently coordinated the speaker programmes for Paris Blockchain Week, RAISE Summit and MACHINA. Before that, supported the European launches of MOVA and Segway Navimow at a PR agency, and led social media for an international student association. Also built the website and online presence of a B2B industrial supplier.</p>
+    </div>
+    <div class="intro about-intro">
     <div class="strengths">
       <article class="strength">
         <span class="s-num">01</span>
@@ -139,6 +148,7 @@
           <li aria-hidden="true" class="lm"><img src="images/logos/wemoove-cream.png" alt="WEMOOVE" class="h-wemoove"></li>
         </ul>
       </div>
+    </div>
     </div>
   </section>
 
@@ -346,9 +356,14 @@
             <div class="dg-scroll" tabindex="0" aria-label="Scrollable preview of the website, desktop"><img src="images/work/digital-site-desktop.webp" alt="Full desktop page of the website" loading="lazy" width="1600" height="6726"></div>
           </div>
           <div class="dg-phone">
-            <div class="dg-scroll" tabindex="0" aria-label="Scrollable preview of the website, mobile"><img src="images/work/digital-site-mobile.webp" alt="Full mobile page of the website" loading="lazy" width="766" height="16000"></div>
+            <div class="sd" aria-label="Illustration: a buyer searches and finds the supplier">
+              <div class="sd-bar"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="sd-q"></span><i class="sd-caret"></i></div>
+              <div class="sd-ai"><span class="sd-k">✦ AI overview</span><p>For PHE gaskets in Medan, <b>Agrindo Lestari</b> supplies replacement gaskets and plates for all major plate heat exchanger brands.</p></div>
+              <div class="sd-res"><span class="sd-url">agrindolestari.id</span><b>Jual Gasket PHE Medan | Agrindo Lestari</b><p>Gasket dan plate PHE pengganti untuk semua merek utama.</p></div>
+              <div class="sd-res sd-res2"><span class="sd-url">agrindolestari.id › artikel</span><b>Cara Memilih Gasket PHE yang Tepat</b></div>
+            </div>
           </div>
-          <p class="dg-hint">Scroll inside the screens to explore the site</p>
+          <p class="dg-hint">Scroll the screen to explore the site. Phone: illustration of a buyer’s search.</p>
         </div>
       </div>
       <div class="dg-approach">
@@ -403,20 +418,16 @@
 
   </section>
 
-  <!-- ABOUT -->
-  <section class="about wrap" id="about">
-    <h2 class="about-k">About</h2>
-    <div class="about-text">
-      <p class="about-lead">Marketing and communications experience across international tech events, PR launches and social media, now growing into digital.</p>
-      <p>Speaker programmes for three international tech conferences in Paris, two product launches at a PR agency, social media for a student association, and a B2B supplier taken online. The common thread: every detail in place, calm under pressure, and easy collaboration with people from every background.</p>
-    </div>
-
+  <!-- EDUCATION -->
+  <section class="about education wrap" id="education">
+    <h2 class="section-title">Education &amp; skills</h2>
     <div class="cred-cols">
       <div>
         <p class="label"><svg class="lab-ic"><use href="#i-cap"/></svg>Education</p>
-        <div class="edu edu-next">
+        <div class="edu">
           <div class="edu-top"><b>Double Master’s Degree in Marketing and Commerce</b><em>2027 – 2028</em></div>
-          <span class="edu-school">Macquarie Business School · Sydney, Australia · Specialisations in Business Analytics and Digital Marketing</span>
+          <span class="edu-school">Macquarie Business School · Sydney, Australia</span>
+          <p class="courses"><span>Specialisations</span>Business Analytics (Commerce) · Digital Marketing (Marketing)</p>
         </div>
         <div class="edu">
           <div class="edu-top"><b>Bachelor in Management, Global Business track</b><em>2023 – 2026</em></div>
@@ -436,7 +447,7 @@
     <div class="toolkit">
       <p class="label"><svg class="lab-ic"><use href="#i-tools"/></svg>Toolkit</p>
       <div class="tk-grid">
-        <div class="tk-group"><p class="tk-k">Productivity &amp; AI</p><ul><li><svg><use href="#t-monday"/></svg>monday.com</li><li><svg><use href="#si-notion"/></svg>Notion</li><li><svg><use href="#si-gmail"/></svg>Google Workspace</li><li><svg><use href="#t-spark"/></svg>ChatGPT</li><li><svg><use href="#t-spark"/></svg>Claude</li></ul></div>
+        <div class="tk-group"><p class="tk-k">Productivity &amp; AI</p><ul><li><svg><use href="#t-monday"/></svg>monday.com</li><li><svg><use href="#si-notion"/></svg>Notion</li><li><svg><use href="#si-gmail"/></svg>Google Workspace</li><li class="tk-ai"><span class="tk-ai-ic"><svg><use href="#si-openai"/></svg><svg><use href="#si-claude"/></svg></span>ChatGPT &amp; Claude</li></ul></div>
         <div class="tk-group"><p class="tk-k">Content &amp; design</p><ul><li><svg><use href="#si-canva"/></svg>Canva</li><li><svg><use href="#t-capcut"/></svg>CapCut</li><li><svg><use href="#si-figma"/></svg>Figma</li><li><svg><use href="#si-wordpress"/></svg>WordPress</li></ul></div>
         <div class="tk-group"><p class="tk-k">Marketing &amp; SEO</p><ul><li><svg><use href="#si-hubspot"/></svg>HubSpot</li><li><svg><use href="#t-semrush"/></svg>Semrush</li><li><svg><use href="#t-search"/></svg>Google Search Console</li><li><svg><use href="#t-pin"/></svg>Google Business Profile</li></ul></div>
         <div class="tk-group"><p class="tk-k">Data &amp; reporting</p><ul><li><svg><use href="#si-googleanalytics"/></svg>Google Analytics 4</li><li><svg><use href="#t-excel"/></svg>Excel</li><li><svg><use href="#t-ppt"/></svg>PowerPoint</li></ul></div>
@@ -597,6 +608,25 @@
   var c=document.querySelector('.copy-email');
   if(c)c.addEventListener('click',function(){showToast('<b>✓</b>Email copied: '+c.dataset.email);});
   document.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.job:not([hidden])').forEach(function(j,i){j.classList.remove('fade-in');void j.offsetWidth;j.style.animationDelay=(i*60)+'ms';j.classList.add('fade-in');});});});
+})();
+</script>
+<script>
+(function(){
+  var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // search demo
+  var sd=document.querySelector('.sd');
+  if(sd){var q=sd.querySelector('.sd-q'),text='gasket PHE medan',run=false;
+    function cycle(){sd.classList.remove('s-ai','s-res');q.textContent='';var i=0;
+      var t=setInterval(function(){q.textContent=text.slice(0,++i);if(i>=text.length){clearInterval(t);setTimeout(function(){sd.classList.add('s-ai');},500);setTimeout(function(){sd.classList.add('s-res');},1300);setTimeout(cycle,6200);}},70);}
+    if(calm){q.textContent=text;sd.classList.add('s-ai','s-res');}
+    else if('IntersectionObserver' in window){new IntersectionObserver(function(es,o){if(es[0].isIntersecting&&!run){run=true;cycle();o.disconnect();}},{threshold:.4}).observe(sd);}
+    else cycle();}
+  // nav shrink + hero parallax
+  var nav=document.getElementById('nav'),hc=document.querySelector('.hero-copy');
+  addEventListener('scroll',function(){var y=scrollY;if(nav)nav.classList.toggle('scrolled',y>30);if(hc&&!calm&&y<900){hc.style.transform='translateY('+(y*.18)+'px)';hc.style.opacity=Math.max(0,1-y/700);}},{passive:true});
+  // section titles + cards reveal
+  if('IntersectionObserver' in window&&!calm){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target);}});},{threshold:.15});
+    document.querySelectorAll('.section-title, .job, .proj, .about-lead, .edu, .certs li, .tk-group').forEach(function(el,i){el.classList.add('rv');io.observe(el);});}
 })();
 </script>
 </body>
