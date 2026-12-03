@@ -626,3 +626,5 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .hero-v .hero-line { max-width: 760px !important; }
 .launch-film { margin-top: 22px; }
 .launch-film .launch-video { max-width: 760px; margin-top: 10px; }
+#hero-name { font-size: clamp(3.8rem, 11vw, 10rem) !important; line-height: .92 !important; }
+.job-body .launch-film { margin-top: 20px; }
