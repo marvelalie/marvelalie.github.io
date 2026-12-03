@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Archivo:wght@500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=11">
-<link rel="stylesheet" href="theme.css?v=2">
+<link rel="stylesheet" href="theme.css?v=3">
 </head>
 <body>
 
@@ -568,7 +568,32 @@
     b.addEventListener('click',function(){var o=p.classList.toggle('pow-open');b.setAttribute('aria-expanded',o);b.querySelector('span').textContent=o?'Hide proof of work':'See proof of work';b.querySelector('i').textContent=o?'−':'+';if(o)window.dispatchEvent(new Event('resize'));});
   });
   var c=document.querySelector('.copy-email');
-  if(c)c.addEventListener('click',function(){var e=c.dataset.email;(navigator.clipboard?navigator.clipboard.writeText(e):Promise.reject()).then(function(){c.querySelector('span').textContent='Copied ✓';c.classList.add('ok');setTimeout(function(){c.querySelector('span').textContent='Copy email';c.classList.remove('ok');},2000);},function(){location.href='mailto:'+e;});});
+  if(c)c.addEventListener('click',function(){var e=c.dataset.email;(navigator.clipboard?navigator.clipboard.writeText(e):Promise.reject()).then(function(){c.querySelector('span').textContent='Copied ✓';c.classList.add('ok');setTimeout(function(){c.querySelector('span').textContent='Copy email';c.classList.remove('ok');},2000);},function(){});});
+})();
+</script>
+<button type="button" class="to-top" aria-label="Back to top">↑</button>
+<div class="toast" role="status" aria-live="polite"></div>
+<script>
+(function(){
+  var fine=matchMedia('(hover: hover) and (pointer: fine)').matches, calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hero=document.querySelector('.hero');
+  if(hero&&fine&&!calm){hero.addEventListener('mousemove',function(e){var r=hero.getBoundingClientRect();hero.style.setProperty('--mx',(e.clientX-r.left)+'px');hero.style.setProperty('--my',(e.clientY-r.top)+'px');});}
+  if(fine&&!calm){document.querySelectorAll('.intro .strength').forEach(function(c){
+    c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.setProperty('--ry',(x*6)+'deg');c.style.setProperty('--rx',(-y*6)+'deg');});
+    c.addEventListener('mouseleave',function(){c.style.setProperty('--ry','0deg');c.style.setProperty('--rx','0deg');});
+  });
+  document.querySelectorAll('.contact .btn, .nav .btn').forEach(function(b){
+    b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.25)+'px)';});
+    b.addEventListener('mouseleave',function(){b.style.transform='';});
+  });}
+  var top=document.querySelector('.to-top');
+  addEventListener('scroll',function(){top.classList.toggle('show',scrollY>900);},{passive:true});
+  top.addEventListener('click',function(){scrollTo({top:0,behavior:calm?'auto':'smooth'});});
+  var toast=document.querySelector('.toast'),tt;
+  window.showToast=function(h){toast.innerHTML=h;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('show');},2200);};
+  var c=document.querySelector('.copy-email');
+  if(c)c.addEventListener('click',function(){showToast('<b>✓</b>Email copied: '+c.dataset.email);});
+  document.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.job:not([hidden])').forEach(function(j,i){j.classList.remove('fade-in');void j.offsetWidth;j.style.animationDelay=(i*60)+'ms';j.classList.add('fade-in');});});});
 })();
 </script>
 </body>
