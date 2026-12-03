@@ -692,3 +692,4 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .mb-base { position: relative; height: 14px; margin: 0 calc(110px - 26px) 0 -26px; border-radius: 0 0 14px 14px; background: linear-gradient(#e7e7ea, #c4c4ca 60%, #a9a9b0); box-shadow: 0 16px 30px -18px rgba(29,27,47,.5); }
 .mb-base span { position: absolute; top: 0; left: 50%; width: 90px; height: 6px; margin-left: -45px; border-radius: 0 0 8px 8px; background: #b5b5bc; }
 @media (max-width: 600px) { .dg-browser.macbook { margin-right: 0 !important; } .mb-base { margin: 0 -14px; } }
+.hero-v .hero-bottom { gap: 18px 28px !important; } .hero-v .hero-grid { padding-left: 12px !important; }
