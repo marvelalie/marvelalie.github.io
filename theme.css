@@ -643,3 +643,4 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .igp-one.swap { opacity: .25; }
 .feed-cap { margin-top: 12px; font-size: .88rem; color: #6b6880; }
 .proj-cars { align-items: start; }
+.hero-v .hero-grid { max-width: 1180px !important; }
