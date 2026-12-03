@@ -644,3 +644,12 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .feed-cap { margin-top: 12px; font-size: .88rem; color: #6b6880; }
 .proj-cars { align-items: start; }
 .hero-v .hero-grid { max-width: 1180px !important; }
+/* hero: text left, buttons beside it */
+.hero-v .hero-bottom { display: flex !important; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+.hero-v .hero-line { margin-bottom: 0 !important; max-width: 680px !important; }
+/* launch film: compact, beside the bullets */
+.job-body:has(.launch-film) { display: grid !important; grid-template-columns: minmax(0,1fr) 340px !important; gap: 34px !important; align-items: start; }
+.job-body .launch-film { margin-top: 6px !important; }
+.job-body .launch-film .launch-video { margin-top: 10px; border-radius: 14px; box-shadow: 0 14px 30px -22px rgba(29,27,47,.55); max-width: none; }
+.job-body .launch-film .label { font-size: .64rem; }
+@media (max-width: 860px) { .job-body:has(.launch-film) { grid-template-columns: 1fr !important; } }
