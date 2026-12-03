@@ -773,3 +773,4 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .proj-digital .dg-browser.macbook { margin-right: 90px !important; }
 .proj-digital .mb-base { margin: 0 calc(90px - 6%) 0 -6% !important; }
 .proj-digital .dg-hint { padding-right: 180px; }
+.igp-one .ig-phone { height: auto !important; padding-bottom: 0 !important; } .igp-one .ig-grid { margin-bottom: -1px; } .igp-one .ig-grid img { display: block; }
