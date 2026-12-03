@@ -107,3 +107,38 @@ img[src*="-cream"] { filter: brightness(0) !important; opacity: .72 !important; 
 .intro .strength:last-child { padding-right: 30px !important; }
 .worked .lm img, .marquee img { filter: brightness(0) !important; opacity: .7 !important; }
 .intro .worked .lm img { filter: brightness(0) !important; opacity: .7 !important; }
+
+/* rotating hero word */
+.rot { display: inline-block; color: var(--indigo); font-weight: 600; transition: opacity .35s, transform .35s; }
+.rot.out { opacity: 0; transform: translateY(6px); }
+
+/* education: upcoming degree */
+.edu-next { margin-bottom: 18px; padding-bottom: 18px; border-bottom: 1px dashed var(--line); }
+.edu-next .edu-top em { background: var(--t-mint); color: var(--mint); font-style: normal; padding: 2px 10px; border-radius: 999px; }
+
+/* toolkit platforms line */
+.tk-platforms { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; font-size: .9rem; color: #45425a; }
+.tk-platforms span { font-size: .68rem; letter-spacing: .2em; text-transform: uppercase; color: var(--indigo); font-weight: 600; margin-right: 6px; }
+.tk-platforms svg { width: 16px; height: 16px; margin-right: -6px; color: var(--ink); }
+
+/* experience filters */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: -10px 0 26px; }
+.filters button { font: inherit; font-size: .86rem; font-weight: 500; padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: #45425a; cursor: pointer; transition: all .2s; }
+.filters button:hover { border-color: var(--indigo); color: var(--indigo); }
+.filters button.is-on { background: var(--indigo); border-color: var(--indigo); color: #fff; }
+.job[hidden] { display: none !important; }
+
+/* proof of work toggle */
+.pow { display: none; }
+.pow.pow-open { display: block; animation: powIn .35s ease; }
+.job-body .promo.pow.pow-open { display: block; }
+@keyframes powIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.pow-btn { display: inline-flex; align-items: center; gap: 10px; margin-top: 20px; font: inherit; font-size: .88rem; font-weight: 600; color: var(--indigo); background: var(--t-indigo); border: 0; border-radius: 999px; padding: 9px 16px; cursor: pointer; transition: background .2s; }
+.pow-btn:hover { background: #e2e5ff; }
+.pow-btn i { font-style: normal; font-size: 1.1rem; line-height: 1; }
+.pow-btn + .pow.pow-open { margin-top: 18px; }
+
+/* copy email */
+.copy-email { cursor: pointer; font: inherit; background: transparent; }
+.copy-email.ok { background: #fff !important; color: var(--mint) !important; }
+.pow-btn { justify-self: start; align-self: start; width: auto; grid-column: 1 / -1; }
