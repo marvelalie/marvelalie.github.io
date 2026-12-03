@@ -682,3 +682,13 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .lh-row i { margin-left: auto; font-style: normal; color: var(--indigo); font-weight: 600; transition: transform .3s; }
 .lh-row:hover { transform: translateY(-3px); box-shadow: 0 18px 34px -26px rgba(29,27,47,.5); }
 .lh-row:hover i { transform: translate(3px,-3px); }
+/* IG phone: full 9-grid visible, no inner scroll */
+.igp-one .ig-phone { height: auto !important; display: block !important; }
+.ig-grid { overflow: visible !important; }
+/* MacBook-style frame for the website preview */
+.dg-browser.macbook { position: relative; background: #0d0d10 !important; border: 0 !important; border-radius: 18px 18px 0 0 !important; padding: 22px 12px 12px !important; box-shadow: 0 0 0 1.5px #3a3a40 inset, 0 30px 60px -36px rgba(29,27,47,.55) !important; margin-right: 110px !important; }
+.mb-cam { position: absolute; top: 8px; left: 50%; width: 7px; height: 7px; margin-left: -3.5px; border-radius: 50%; background: #2a2a30; box-shadow: 0 0 0 1.5px #1a1a1f; }
+.dg-browser.macbook .dg-scroll { border-radius: 4px; height: 360px !important; }
+.mb-base { position: relative; height: 14px; margin: 0 calc(110px - 26px) 0 -26px; border-radius: 0 0 14px 14px; background: linear-gradient(#e7e7ea, #c4c4ca 60%, #a9a9b0); box-shadow: 0 16px 30px -18px rgba(29,27,47,.5); }
+.mb-base span { position: absolute; top: 0; left: 50%; width: 90px; height: 6px; margin-left: -45px; border-radius: 0 0 8px 8px; background: #b5b5bc; }
+@media (max-width: 600px) { .dg-browser.macbook { margin-right: 0 !important; } .mb-base { margin: 0 -14px; } }
