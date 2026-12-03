@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Archivo:wght@500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=11">
-<link rel="stylesheet" href="theme.css?v=3">
+<link rel="stylesheet" href="theme.css?v=5">
 </head>
 <body>
 
@@ -59,6 +59,7 @@
   <symbol id="t-semrush" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4.5" fill="currentColor"/><path d="M7 15c2.5-4 5.5-6 10-6" fill="none" style="stroke:#fff" stroke-width="2" stroke-linecap="round"/></symbol>
   <symbol id="t-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
   <symbol id="t-pin" viewBox="0 0 24 24"><path d="M12 2.5c-3.9 0-7 3-7 6.9 0 5.1 7 12.1 7 12.1s7-7 7-12.1c0-3.9-3.1-6.9-7-6.9z" fill="currentColor"/><circle cx="12" cy="9.4" r="2.6" style="fill:#fff"/></symbol>
+  <symbol id="t-ai" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4.5" fill="currentColor"/><text x="12" y="16.2" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9.5" font-weight="700" style="fill:#fff">AI</text></symbol>
 </svg>
 
 <header class="nav" id="nav">
@@ -81,12 +82,21 @@
 <main id="top">
 
   <!-- HERO -->
-  <section class="hero">
-    <div class="wrap">
-      <p class="role">Marketing · Communications · Events</p>
-      <h1 id="hero-name">Marvela Rusly<span class="dot">.</span></h1>
-      <p class="hero-line">Marketing and communications across <span class="rot" aria-live="polite">international events</span>.</p>
+  <section class="hero hero-v hv-a">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="role hx" style="--d:0">Marketing · Communications · Events</p>
+        <h1 id="hero-name"><span class="hw"><span style="--d:1">Marvela</span></span> <span class="hw"><span style="--d:2">Rusly<span class="dot">.</span></span></span></h1>
+        <div class="hero-bottom"><p class="hero-line hx" style="--d:3">Marketing and communications across <span class="hl">events</span>, <span class="hl">PR</span>, <span class="hl">social media</span> and <span class="hl">digital</span>.</p>
+        <div class="hero-cta hx" style="--d:4">
+          <a class="btn btn-dark" href="#projects">View work <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-line" href="https://drive.google.com/file/d/1ZQbZl5pigATwOoCZvLQk5r1AhDnB4sYM/view?usp=share_link" target="_blank" rel="noopener" data-goatcounter-click="click-cv-hero">Download CV</a>
+        </div></div>
+        <span class="scroll-cue hx" style="--d:5">Scroll</span>
+      </div>
     </div>
+    <div class="hero-band" aria-hidden="true"><div class="band-track"><span>Marketing</span><i>✦</i><span>Communications</span><i>✦</i><span>Events</span><i>✦</i><span>PR &amp; Media</span><i>✦</i><span>Social Media</span><i>✦</i><span>Digital</span><i>✦</i><span>Marketing</span><i>✦</i><span>Communications</span><i>✦</i><span>Events</span><i>✦</i><span>PR &amp; Media</span><i>✦</i><span>Social Media</span><i>✦</i><span>Digital</span><i>✦</i></div></div>
   </section>
 
   <section class="intro wrap" aria-label="What I do">
@@ -107,7 +117,7 @@
         <span class="s-num">03</span>
         <h2>Digital marketing</h2>
         <p class="s-what">Social media content, websites and performance tracking with Google Analytics.</p>
-        <p class="s-proof"><b class="s-sm">Google · HubSpot</b><span>certifications</span></p>
+        <p class="s-proof"><b class="s-sm">1 website</b><span>planned, built and launched</span></p>
       </article>
     </div>
 
@@ -145,7 +155,7 @@
         <p class="label"><svg class="lab-ic"><use href="#i-cap"/></svg>Education</p>
         <div class="edu edu-next">
           <div class="edu-top"><b>Double Master’s Degree in Marketing and Commerce</b><em>2027 – 2028</em></div>
-          <span class="edu-school">Macquarie Business School, Sydney · Business Analytics specialisation</span>
+          <span class="edu-school">Macquarie Business School, Sydney · Specialisations in Business Analytics and Digital Marketing</span>
         </div>
         <div class="edu">
           <div class="edu-top"><b>Bachelor in Management, Global Business track</b><em>2023 – 2026</em></div>
@@ -165,7 +175,7 @@
     <div class="toolkit">
       <p class="label"><svg class="lab-ic"><use href="#i-tools"/></svg>Toolkit</p>
       <div class="tk-grid">
-        <div class="tk-group"><p class="tk-k">Productivity &amp; AI</p><ul><li><svg><use href="#t-monday"/></svg>monday.com</li><li><svg><use href="#si-notion"/></svg>Notion</li><li><svg><use href="#si-gmail"/></svg>Google Workspace</li><li><svg><use href="#t-spark"/></svg>ChatGPT &amp; Claude</li></ul></div>
+        <div class="tk-group"><p class="tk-k">Productivity &amp; AI</p><ul><li><svg><use href="#t-monday"/></svg>monday.com</li><li><svg><use href="#si-notion"/></svg>Notion</li><li><svg><use href="#si-gmail"/></svg>Google Workspace</li><li><svg><use href="#t-ai"/></svg>AI tools</li></ul></div>
         <div class="tk-group"><p class="tk-k">Content &amp; design</p><ul><li><svg><use href="#si-canva"/></svg>Canva</li><li><svg><use href="#t-capcut"/></svg>CapCut</li><li><svg><use href="#si-figma"/></svg>Figma</li><li><svg><use href="#si-wordpress"/></svg>WordPress</li></ul></div>
         <div class="tk-group"><p class="tk-k">Marketing &amp; SEO</p><ul><li><svg><use href="#si-hubspot"/></svg>HubSpot</li><li><svg><use href="#t-semrush"/></svg>Semrush</li><li><svg><use href="#t-search"/></svg>Google Search Console</li><li><svg><use href="#t-pin"/></svg>Google Business Profile</li></ul></div>
         <div class="tk-group"><p class="tk-k">Data &amp; reporting</p><ul><li><svg><use href="#si-googleanalytics"/></svg>Google Analytics 4</li><li><svg><use href="#t-excel"/></svg>Excel</li><li><svg><use href="#t-ppt"/></svg>PowerPoint</li></ul></div>
@@ -557,8 +567,11 @@
 <script data-goatcounter="https://marvela.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
 (function(){
-  var rot=document.querySelector('.rot'),w=['international events','PR launches','social media','digital'],i=0;
-  if(rot&&!matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(function(){rot.classList.add('out');setTimeout(function(){i=(i+1)%w.length;rot.textContent=w[i];rot.classList.remove('out');},350);},2600);}
+  var hls=document.querySelectorAll('.hero-line .hl'),hi=0;
+  if(hls.length){hls[0].classList.add('on');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(function(){hls[hi].classList.remove('on');hi=(hi+1)%hls.length;hls[hi].classList.add('on');},1800);}
+  document.documentElement.classList.add('loaded');
+  var art=document.querySelector('.hero-art');
+  if(art&&matchMedia('(hover: hover) and (pointer: fine)').matches&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelector('.hero').addEventListener('mousemove',function(e){var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;art.style.setProperty('--px',x);art.style.setProperty('--py',y);});}
   var fb=document.querySelectorAll('.filters button'),jobs=document.querySelectorAll('.job[data-tags]');
   fb.forEach(function(b){b.addEventListener('click',function(){fb.forEach(function(x){x.classList.toggle('is-on',x===b);});var f=b.dataset.f;jobs.forEach(function(j){j.hidden=!(f==='all'||j.dataset.tags.split(' ').indexOf(f)>-1);});});});
   document.querySelectorAll('.job').forEach(function(job){
