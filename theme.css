@@ -1,0 +1,109 @@
+/* ===== Colour theme: light, colourful, professional ===== */
+:root {
+  --ink: #1d1b2f;
+  --indigo: #4f46e5;
+  --coral: #e8553f;
+  --amber: #ffc857;
+  --mint: #12a17a;
+  --t-indigo: #eef0ff;
+  --t-coral: #fff0eb;
+  --t-mint: #e6f6f0;
+  --t-amber: #fff6e0;
+  --line: rgba(29, 27, 47, .1);
+}
+body { background: #faf7f2; color: var(--ink); }
+
+/* nav */
+.nav { background: rgba(255, 255, 255, .88); border-bottom: 1px solid var(--line); }
+.sig { color: var(--ink); }
+.menu-btn span { background: var(--ink); }
+.icon-btn { color: var(--ink); }
+.icon-btn:hover { background: var(--indigo); border-color: var(--indigo); color: #fff; }
+.btn-dark, .nav .btn-dark { background: var(--ink); color: #fff; }
+.btn-dark:hover { background: var(--indigo); }
+.progress { background: linear-gradient(90deg, var(--indigo), var(--coral), var(--amber)) !important; }
+
+/* hero */
+.hero { background:
+  radial-gradient(520px 320px at 88% 18%, rgba(79, 70, 229, .16), transparent 70%),
+  radial-gradient(420px 300px at 72% 85%, rgba(232, 85, 63, .14), transparent 70%),
+  radial-gradient(380px 260px at 8% 10%, rgba(255, 200, 87, .22), transparent 70%); }
+.hero::before { display: none; }
+.hero h1 { color: var(--ink); }
+.hero h1 .dot { color: var(--coral); }
+.hero .role { color: var(--indigo); }
+.hero-line { color: #45425a; }
+
+/* strengths: one tint each */
+.strength { border: 0 !important; box-shadow: 0 1px 0 rgba(29, 27, 47, .04); }
+.strength:nth-child(1) { background: var(--t-indigo) !important; }
+.strength:nth-child(2) { background: var(--t-coral) !important; }
+.strength:nth-child(3) { background: var(--t-mint) !important; }
+.strength:nth-child(1) .s-num, .strength:nth-child(1) .s-proof b { color: var(--indigo) !important; }
+.strength:nth-child(2) .s-num, .strength:nth-child(2) .s-proof b { color: var(--coral) !important; }
+.strength:nth-child(3) .s-num, .strength:nth-child(3) .s-proof b { color: var(--mint) !important; }
+.strength:hover { box-shadow: 0 20px 40px -24px rgba(29, 27, 47, .35); }
+.worked img, .lm img { filter: brightness(0); opacity: .55; }
+
+/* section titles */
+.section-title { color: var(--ink); }
+.section-title::before { color: var(--coral) !important; }
+.about-k { color: var(--indigo) !important; }
+
+/* cards */
+.job, .proj { background: #fff !important; border: 1px solid var(--line) !important; box-shadow: 0 24px 48px -36px rgba(29, 27, 47, .35); position: relative; overflow: hidden; }
+.job::before, .proj::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: 4px; }
+.job:nth-of-type(1)::before { background: var(--indigo); }
+.job:nth-of-type(2)::before { background: var(--coral); }
+.job:nth-of-type(3)::before { background: var(--mint); }
+.job:nth-of-type(4)::before { background: var(--amber); }
+.proj:nth-of-type(1)::before { background: linear-gradient(90deg, var(--indigo), var(--coral)); }
+.proj:nth-of-type(2)::before { background: linear-gradient(90deg, var(--coral), var(--amber)); }
+.job-logo { background: #f6f4ef !important; }
+.job-co, .job-co a { color: var(--indigo) !important; }
+.job-date { background: var(--t-indigo) !important; color: var(--indigo); }
+
+/* stat boxes */
+.impact > *, .impact li, .impact div { background: var(--t-indigo); border-color: transparent !important; }
+.impact b { color: var(--indigo) !important; }
+
+/* inner panels */
+.programme, .report, .promo li, .press-band, .dg-steps li { background: #f8f7fc !important; }
+.programme-k, .label, .tile-k { color: var(--indigo) !important; }
+.programme li::before, .dg-steps li::before { color: var(--coral) !important; }
+.programme-link, .proj a.programme-link { color: var(--coral) !important; }
+.press-band { color: var(--ink) !important; }
+.tier-bar span { background: rgba(79, 70, 229, .85) !important; color: #fff !important; }
+.tier-bar span:nth-child(2) { background: rgba(79, 70, 229, .55) !important; }
+.tier-bar span:nth-child(3) { background: rgba(79, 70, 229, .25) !important; color: var(--ink) !important; }
+.promo li::before { color: var(--coral) !important; }
+.dg-steps li { padding: 16px; border-radius: 14px; }
+.dg-browser { background: #ececf4 !important; box-shadow: 0 30px 60px -30px rgba(29, 27, 47, .45) !important; }
+.dg-bar i:nth-child(1) { background: #ff5f57; } .dg-bar i:nth-child(2) { background: #febc2e; } .dg-bar i:nth-child(3) { background: #28c840; }
+.dg-bar span { background: #fff !important; color: #6b6880 !important; }
+
+/* chips */
+.kw li { background: var(--t-indigo) !important; border-color: transparent !important; color: var(--indigo) !important; }
+.mini li { background: var(--t-coral) !important; color: var(--coral); }
+.car-btn { color: var(--ink) !important; }
+.car-btn:hover { border-color: var(--indigo) !important; color: var(--indigo) !important; }
+
+/* contact: one bold colour block to close */
+.contact { background: linear-gradient(135deg, #3730a3, #4f46e5 55%, #7c3aed) !important; color: #fff !important; }
+.contact h2, .contact .foot, .contact .open-label { color: #fff !important; }
+.contact .open-label { opacity: .8; }
+.contact-star { color: var(--amber) !important; }
+.open-to-list li { border-color: rgba(255, 255, 255, .35) !important; color: #fff !important; background: rgba(255, 255, 255, .08) !important; }
+.contact .btn-gold { background: var(--amber) !important; color: var(--ink) !important; }
+.contact .btn-ghost { border-color: rgba(255, 255, 255, .5) !important; color: #fff !important; }
+.contact .btn-ghost:hover { background: #fff !important; color: var(--indigo) !important; }
+.btn-gold { background: var(--amber); color: var(--ink); }
+img[src*="-cream"] { filter: brightness(0) !important; opacity: .72 !important; }
+.strength { border-radius: 20px !important; }
+.strengths { gap: 14px; border: 0 !important; }
+.intro .strengths { gap: 14px !important; border: 0 !important; }
+.intro .strength { padding: 32px 30px 34px !important; border-radius: 20px !important; border: 0 !important; }
+.intro .strength:first-child { padding-left: 30px !important; }
+.intro .strength:last-child { padding-right: 30px !important; }
+.worked .lm img, .marquee img { filter: brightness(0) !important; opacity: .7 !important; }
+.intro .worked .lm img { filter: brightness(0) !important; opacity: .7 !important; }
