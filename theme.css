@@ -653,3 +653,10 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .job-body .launch-film .launch-video { margin-top: 10px; border-radius: 14px; box-shadow: 0 14px 30px -22px rgba(29,27,47,.55); max-width: none; }
 .job-body .launch-film .label { font-size: .64rem; }
 @media (max-width: 860px) { .job-body:has(.launch-film) { grid-template-columns: 1fr !important; } }
+.st-icons { display: inline-flex !important; align-items: center; gap: 4px; letter-spacing: 0 !important; }
+.st-icons svg { display: block; fill: currentColor; color: #111; }
+.ap-status, .sd-status { height: 20px; padding: 0 16px 0 18px !important; }
+/* instant concept switch with a tiny fade-in */
+.igp-one, .igp-one.swap { opacity: 1 !important; transition: none !important; }
+.igp-one.swap .ig-grid img, .igp-one.swap .ig-av, .igp-one.swap .ig-hl i { animation: igIn .18s ease-out; }
+@keyframes igIn { from { opacity: .4; } to { opacity: 1; } }
