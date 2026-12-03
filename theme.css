@@ -502,3 +502,6 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .promo.no-pow .flow-steps b { border: 0 !important; padding: 0 !important; margin: 0 !important; }
 .promo.no-pow .flow-steps li::before { font-family: inherit !important; font-size: .7rem !important; }
 .promo.no-pow .flow-steps li { border-bottom: 1px solid var(--line) !important; }
+/* name: static, no motion */
+#hero-name { letter-spacing: -.03em !important; }
+#hero-name, #hero-name * { transition: none !important; animation: none !important; transform: none !important; opacity: 1 !important; }

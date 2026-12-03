@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Archivo:wght@500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=11">
-<link rel="stylesheet" href="theme.css?v=9">
+<link rel="stylesheet" href="theme.css?v=10">
 </head>
 <body>
 
@@ -90,7 +90,7 @@
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="role hx" style="--d:0">Marketing · Communications · Events</p>
-        <h1 id="hero-name" aria-label="Marvela Rusly"><span class="nw" aria-hidden="true"><span class="ch" style="--c:0">M</span><span class="ch" style="--c:1">a</span><span class="ch" style="--c:2">r</span><span class="ch" style="--c:3">v</span><span class="ch" style="--c:4">e</span><span class="ch" style="--c:5">l</span><span class="ch" style="--c:6">a</span></span> <span class="nw" aria-hidden="true"><span class="ch" style="--c:7">R</span><span class="ch" style="--c:8">u</span><span class="ch" style="--c:9">s</span><span class="ch" style="--c:10">l</span><span class="ch" style="--c:11">y</span><span class="ch dot" style="--c:12">.</span></span></h1>
+        <h1 id="hero-name">Marvela Rusly<span class="dot">.</span></h1>
         <div class="hero-bottom"><p class="hero-line hx" style="--d:3"><span class="hl">Marketing</span>, <span class="hl">communications</span> and <span class="hl">events</span> that bring brands closer to the people they want to reach.</p>
         <div class="hero-cta hx" style="--d:4">
           <a class="btn btn-dark" href="#about">Discover more <span aria-hidden="true">↓</span></a>
@@ -636,7 +636,7 @@
     else cycle();}
   // nav shrink + hero parallax
   var nav=document.getElementById('nav'),hc=document.querySelector('.hero-copy');
-  addEventListener('scroll',function(){var y=scrollY;if(nav)nav.classList.toggle('scrolled',y>30);if(hc&&!calm&&y<900){hc.style.transform='translateY('+(y*.18)+'px)';hc.style.opacity=Math.max(0,1-y/700);}},{passive:true});
+  addEventListener('scroll',function(){var y=scrollY;if(nav)nav.classList.toggle('scrolled',y>30);},{passive:true});
   // section titles + cards reveal
   if('IntersectionObserver' in window&&!calm){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target);}});},{threshold:.15});
     document.querySelectorAll('.section-title, .job, .proj, .about-lead, .edu, .certs li, .tk-group').forEach(function(el,i){el.classList.add('rv');io.observe(el);});}
