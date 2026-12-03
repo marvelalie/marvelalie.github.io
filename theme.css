@@ -757,3 +757,19 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .job .proof .guide-pages img { display: block; width: 100%; aspect-ratio: 3 / 4; height: auto; object-fit: cover; object-position: top; border-radius: 0 !important; box-shadow: none !important; }
 .job .proof .links { margin-top: 26px; }
 @media (max-width: 700px) { .job .proof .guide-pages { grid-template-columns: 1fr 1fr !important; } .job .proof .car-slide img { height: 240px !important; } }
+/* Mercure: compact role line */
+.role-line { grid-column: 1 / -1; display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; margin-top: 18px; padding-top: 16px; border-top: 1px dashed var(--line); }
+.role-line .label { margin: 0 !important; }
+.role-line ol { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; list-style: none; padding: 0; margin: 0; counter-reset: rl; }
+.role-line li { counter-increment: rl; font-size: .85rem; font-weight: 500; color: var(--ink); padding: 5px 12px; border-radius: 999px; background: var(--t-coral); }
+.role-line li::before { content: counter(rl, decimal-leading-zero) "  "; color: var(--coral); font-weight: 700; font-size: .72rem; white-space: pre; }
+.role-line li + li { position: relative; margin-left: 18px; }
+.role-line li + li::after { content: "→"; position: absolute; left: -17px; top: 50%; transform: translateY(-50%); color: #b1aec2; font-size: .8rem; }
+/* Mercure launch column a bit smaller */
+.job-body:has(.launch-film) { grid-template-columns: minmax(0,1fr) 300px !important; }
+/* search phone: normal size again */
+.proj-digital .dg-phone { width: 168px !important; border-radius: 26px !important; padding: 5px !important; }
+.proj-digital .sd { zoom: .82 !important; height: 380px !important; }
+.proj-digital .dg-browser.macbook { margin-right: 90px !important; }
+.proj-digital .mb-base { margin: 0 calc(90px - 6%) 0 -6% !important; }
+.proj-digital .dg-hint { padding-right: 180px; }
