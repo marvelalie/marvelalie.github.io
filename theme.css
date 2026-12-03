@@ -746,3 +746,14 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .job .proof .guide-pages { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 10px !important; }
 .job .proof .guide-pages img { width: 100%; height: auto; border-radius: 6px; box-shadow: 0 10px 24px -18px rgba(29,27,47,.5); }
 @media (max-width: 800px) { .job .proof { grid-template-columns: 1fr; } }
+/* proof of work: tidy stacked layout, everything the same width */
+.job .proof { display: block !important; }
+.job .proof .proof-grid { margin-top: 6px !important; }
+.job .proof .car-slide img { width: 100%; height: 380px !important; object-fit: cover; border-radius: 14px; }
+.job .proof .guide { margin-top: 30px !important; }
+.job .proof .guide-pages { grid-template-columns: repeat(4, minmax(0,1fr)) !important; gap: 14px !important; margin-top: 10px; }
+.job .proof .guide-pages a { display: block; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: #fff; transition: transform .3s cubic-bezier(.22,1,.36,1), box-shadow .3s; }
+.job .proof .guide-pages a:hover { transform: translateY(-4px); box-shadow: 0 18px 34px -24px rgba(29,27,47,.5); }
+.job .proof .guide-pages img { display: block; width: 100%; aspect-ratio: 3 / 4; height: auto; object-fit: cover; object-position: top; border-radius: 0 !important; box-shadow: none !important; }
+.job .proof .links { margin-top: 26px; }
+@media (max-width: 700px) { .job .proof .guide-pages { grid-template-columns: 1fr 1fr !important; } .job .proof .car-slide img { height: 240px !important; } }
