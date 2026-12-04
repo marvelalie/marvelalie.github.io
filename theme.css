@@ -927,3 +927,16 @@ a, button { -webkit-tap-highlight-color: transparent; }
 /* any sub-pixel gap under the grid shows the black frame, never white */
 .igp-one .ig-phone { background: linear-gradient(#fff, #fff) no-repeat top / 100% 60%, #111 !important; }
 .igp-one .ig-grid img { transform: scale(1.01); transform-origin: top center; }
+
+/* ===== motion polish: one easing, lighter effects, staggered reveals ===== */
+:root { --ease: cubic-bezier(.22,1,.36,1); }
+html { scroll-padding-top: 84px; }
+.rv { opacity: 0; transform: translate3d(0,18px,0); filter: none !important; transition: opacity .7s var(--ease), transform .8s var(--ease) !important; transition-delay: calc(var(--i, 0) * 70ms) !important; }
+.rv.seen { opacity: 1; transform: none; }
+.section-title.rv, .about-lead.rv, .about-intro .strength.rv { filter: blur(4px) !important; transition: opacity .7s var(--ease), transform .8s var(--ease), filter .7s var(--ease) !important; transition-delay: calc(var(--i, 0) * 70ms) !important; }
+.section-title.rv.seen, .about-lead.rv.seen, .about-intro .strength.rv.seen { filter: none !important; }
+.job.rv, .proj.rv { transition-delay: 0s !important; }
+.hero-v .hero-grid { transition: none; backface-visibility: hidden; }
+.btn, .pow-btn, .car-btn, .feed-tabs button, .strength, .dg-steps li, .tk-group li { transition-timing-function: var(--ease) !important; }
+.car-track { scroll-behavior: smooth; -webkit-overflow-scrolling: touch; }
+@media (prefers-reduced-motion: reduce) { .rv, .section-title.rv, .about-lead.rv, .about-intro .strength.rv { opacity: 1 !important; transform: none !important; filter: none !important; transition: none !important; } html { scroll-behavior: auto; } }
