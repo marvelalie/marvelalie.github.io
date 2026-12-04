@@ -1097,3 +1097,15 @@ html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.he
 .proj-digital .dg-browser.macbook { margin: 0 134px 0 0 !important; }
 .proj-digital .mb-base { margin: 0 112px 0 -22px !important; }
 .proj-digital .dg-hint { padding-right: 160px !important; padding-left: 0 !important; }
+/* ===== device stage: soft backdrop, devices standing on one line ===== */
+.proj-digital .dg-devices { position: relative !important; padding: 44px 30px 22px !important; border-radius: 26px; background:
+  radial-gradient(60% 55% at 35% 40%, rgba(79,70,229,.14), transparent 70%),
+  radial-gradient(45% 45% at 85% 70%, rgba(232,85,63,.12), transparent 70%),
+  linear-gradient(180deg, #f6f4fd, #fbf8f3) !important; overflow: hidden; }
+.proj-digital .dg-devices::after { content: ""; position: absolute; left: 8%; right: 8%; bottom: 52px; height: 26px; border-radius: 50%; background: radial-gradient(closest-side, rgba(29,27,47,.22), transparent); filter: blur(6px); z-index: 0; }
+.proj-digital .dg-browser.macbook, .proj-digital .mb-base, .proj-digital .dg-phone { position: relative; z-index: 1; }
+.proj-digital .dg-browser.macbook { margin: 0 128px 0 6px !important; box-shadow: 0 1px 0 rgba(255,255,255,.12) inset !important; }
+.proj-digital .mb-base { margin: 0 106px 0 -16px !important; }
+.proj-digital .dg-phone { position: absolute !important; right: 30px !important; bottom: 64px !important; box-shadow: 0 30px 50px -26px rgba(29,27,47,.6) !important; }
+.proj-digital .dg-hint { position: relative; z-index: 1; margin: 22px 0 0 !important; padding: 0 !important; text-align: center; font-size: .78rem !important; color: #7a7690; }
+.proj-digital .dg-devices { padding-top: 96px !important; } .proj-digital .dg-devices::after { bottom: 56px; }
