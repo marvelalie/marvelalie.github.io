@@ -1093,3 +1093,7 @@ html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.he
 .yt-play svg { width: 24px; height: 24px; fill: #1d1b2f; margin-left: 3px; }
 .yt-facade:hover .yt-play { transform: scale(1.08); }
 .yt-facade iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+/* phone sits next to the laptop and only touches its frame, never the screen */
+.proj-digital .dg-browser.macbook { margin: 0 134px 0 0 !important; }
+.proj-digital .mb-base { margin: 0 112px 0 -22px !important; }
+.proj-digital .dg-hint { padding-right: 160px !important; padding-left: 0 !important; }
