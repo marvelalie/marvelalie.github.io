@@ -1084,3 +1084,12 @@ html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.he
 .launch-film.rv, .agenda-wrap.rv { transform: translate3d(0,40px,0) scale(.98) !important; }
 .rv.seen, .section-title.rv.seen, .about-lead.rv.seen, .dg-devices.rv.seen, .launch-film.rv.seen, .agenda-wrap.rv.seen { opacity: 1; transform: none !important; }
 .job.rv, .proj.rv { opacity: 1 !important; transform: none !important; }
+
+/* YouTube: clean cover with our own play button; no YouTube title bar until played */
+.yt-facade { position: relative; cursor: pointer; background: #111; overflow: hidden; }
+.yt-facade img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.02); transition: transform .6s var(--ease), filter .4s; }
+.yt-facade:hover img { transform: scale(1.06); filter: brightness(.9); }
+.yt-play { position: absolute; left: 50%; top: 50%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border: 0; border-radius: 50%; background: rgba(255,255,255,.92); display: grid; place-items: center; cursor: pointer; box-shadow: 0 10px 30px -8px rgba(0,0,0,.5); transition: transform .3s var(--ease); }
+.yt-play svg { width: 24px; height: 24px; fill: #1d1b2f; margin-left: 3px; }
+.yt-facade:hover .yt-play { transform: scale(1.08); }
+.yt-facade iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
