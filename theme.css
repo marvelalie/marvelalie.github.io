@@ -875,3 +875,7 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .sd-h { display: block; font-size: 11px; color: #202124; margin-bottom: 4px; }
 .sd-q2 { display: flex; justify-content: space-between; align-items: center; padding: 7px 0; border-bottom: 1px solid #ebebeb; font-size: 9.5px; color: #202124; }
 .sd-q2 i { font-style: normal; color: #5f6368; font-size: 10px; }
+
+.s-link a { text-decoration: none; }
+.s-link b { font-size: clamp(1.5rem, 2.3vw, 2rem) !important; letter-spacing: -.02em; line-height: 1.15; }
+.s-link a:hover b { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
