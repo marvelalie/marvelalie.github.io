@@ -1069,3 +1069,18 @@ html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.he
 .job .agenda-wrap, .job .launch-film { margin-top: 22px !important; }
 .about-lead.about-sm { font-size: clamp(1.1rem, 1.45vw, 1.3rem) !important; font-weight: 600 !important; line-height: 1.5 !important; letter-spacing: -.01em !important; max-width: 60ch !important; }
 .proj .label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* contact buttons: identical type and height */
+.contact .btn, .contact button.btn { font: 600 1rem/1 var(--sans, "Inter Tight", sans-serif) !important; height: 50px; padding: 0 26px !important; display: inline-flex; align-items: center; gap: 10px; letter-spacing: -.005em; }
+.contact .btn .btn-ic { width: 18px; height: 18px; }
+/* laptop fully visible; phone only overlaps the laptop's edge */
+.proj-digital .dg-top { grid-template-columns: minmax(0,1fr) minmax(0,1.4fr) !important; }
+.proj-digital .dg-browser.macbook { margin: 0 104px 0 22px !important; }
+.proj-digital .mb-base { margin: 0 84px 0 0 !important; }
+.proj-digital .dg-hint { padding-right: 160px !important; }
+
+/* scroll reveals: clearly visible but calm, staggered inside each group */
+.rv, .section-title.rv, .about-lead.rv { opacity: 0; transform: translate3d(0,32px,0) !important; transition: opacity .9s var(--ease), transform 1s var(--ease) !important; transition-delay: calc(var(--i, 0) * 90ms) !important; }
+.dg-devices.rv { transform: translate3d(48px,0,0) !important; }
+.launch-film.rv, .agenda-wrap.rv { transform: translate3d(0,40px,0) scale(.98) !important; }
+.rv.seen, .section-title.rv.seen, .about-lead.rv.seen, .dg-devices.rv.seen, .launch-film.rv.seen, .agenda-wrap.rv.seen { opacity: 1; transform: none !important; }
+.job.rv, .proj.rv { opacity: 1 !important; transform: none !important; }
