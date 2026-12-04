@@ -1068,3 +1068,4 @@ html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.he
 .did li + li { margin-top: 6px !important; }
 .job .agenda-wrap, .job .launch-film { margin-top: 22px !important; }
 .about-lead.about-sm { font-size: clamp(1.1rem, 1.45vw, 1.3rem) !important; font-weight: 600 !important; line-height: 1.5 !important; letter-spacing: -.01em !important; max-width: 60ch !important; }
+.proj .label { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
