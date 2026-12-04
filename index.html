@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Archivo:wght@500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=11">
-<link rel="stylesheet" href="theme.css?v=31">
+<link rel="stylesheet" href="theme.css?v=32">
 </head>
 <body>
 
@@ -90,7 +90,7 @@
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="role hx" style="--d:0">Marketing · Communications · Events</p>
-        <h1 id="hero-name">Marvela Rusly<span class="dot">.</span></h1>
+        <h1 id="hero-name">Marvela<br><span class="nw">Rusly<span class="dot">.</span></span></h1>
         <div class="hero-bottom"><p class="hero-line hx" style="--d:3">Hands-on experience in <span class="hl">marketing</span>, <span class="hl">communications</span> and <span class="hl">events</span>.</p>
         <div class="hero-cta hx" style="--d:4">
           <a class="btn btn-dark" href="#about">Discover more <span aria-hidden="true">↓</span></a>
@@ -126,7 +126,7 @@
         <span class="s-num">03</span>
         <h2>Brand &amp; online presence</h2>
         <p class="s-what">Social content, websites and search visibility that help people find, and trust, a brand.</p>
-        <p class="s-proof"><b class="s-sm">Built from scratch</b><span>website, SEO and Google Maps listing for an industrial B2B supplier</span></p>
+        <p class="s-proof"><b data-count="18">18</b><span>website pages, in 3 languages</span></p>
       </article>
     </div>
 
@@ -370,7 +370,7 @@
       <div class="proj-cars">
         <div>
           <p class="programme-k">Feed concepts</p>
-          <div class="feed-tabs" role="tablist"><button type="button" class="on" data-i="1" data-cap="Keep the luxury, add Gen Z shots">Look 1</button><button type="button" data-i="2" data-cap="Same look, cleaner colour story">Look 2</button><button type="button" data-i="3" data-cap="Street style, outfits in real life">Look 3</button></div>
+          <div class="feed-tabs" role="tablist"><button type="button" class="on" data-i="1" data-cap="Keep the luxury, add Gen Z shots">Concept 1</button><button type="button" data-i="2" data-cap="Same look, cleaner colour story">Concept 2</button><button type="button" data-i="3" data-cap="Street style, outfits in real life">Concept 3</button></div>
           <figure class="igp igp-one"><div class="ig-phone"><div class="ig-top"><b>brand.official <small>⌄</small></b><span class="ig-ticons"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2"/></svg><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2"/></svg></span></div><div class="ig-prof"><span class="ig-av" style="background-image:url(images/work/feed-1.webp)"></span><div class="ig-stats"><span><b>312</b>posts</span><span><b>48.2K</b>followers</span><span><b>210</b>following</span></div></div><div class="ig-bio"><b>Brand</b><span>Luxury fashion · Paris</span><span class="ig-link">brand.com</span></div><div class="ig-btns"><span>Following ⌄</span><span>Message</span><span class="ig-plus">+</span></div><div class="ig-tabs"><span class="on"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 9.3h16M4 14.6h16M9.3 4v16M14.6 4v16" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg></span><span><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7.5 18c1-2.5 2.6-3.5 4.5-3.5s3.5 1 4.5 3.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></div><div class="ig-grid"><img src="images/work/feed-1.webp" alt="Feed concept" decoding="async"></div></div><figcaption class="feed-cap">Keep the luxury, add Gen Z shots</figcaption></figure>
         </div>
         <div>
@@ -645,6 +645,11 @@ function go(){img.src=src;f.querySelectorAll('.ig-av, .ig-hl i').forEach(functio
 (function(){var ph=document.querySelector('.igp-one .ig-phone'),ref=document.querySelector('.phones .car-slide img');if(!ph||!ref)return;
 function fit(){var w=ref.getBoundingClientRect().width;if(w>0)ph.style.zoom=(w/290).toFixed(4);}
 if(ref.complete)fit();ref.addEventListener('load',fit);window.addEventListener('resize',fit);})();
+</script>
+<script>
+(function(){var h=document.querySelector('.hero-v .hero-grid');if(!h||matchMedia('(prefers-reduced-motion: reduce)').matches)return;var tk=false;
+function u(){tk=false;var y=window.scrollY,H=h.offsetHeight||600,p=Math.min(Math.max(y/H,0),1);h.style.filter=p>0?'blur('+(p*4).toFixed(2)+'px)':'';h.style.opacity=(1-p*.5).toFixed(3);h.style.transform=p>0?'translateY('+(y*.18).toFixed(1)+'px)':'';}
+window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(u);}},{passive:true});u();})();
 </script>
 </body>
 </html>
