@@ -250,7 +250,7 @@ if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{win
         <div class="launch-film">
           <p class="label">Launch highlights</p>
           <div class="lh-card">
-            <div class="launch-video yt-facade" data-yt="WvjE1g93IBo"><img src="https://i.ytimg.com/vi/WvjE1g93IBo/hqdefault.jpg" alt="MOVA Western Europe launch event in Berlin" loading="lazy"><button type="button" class="yt-play" aria-label="Play the MOVA launch film"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button></div>
+            <div class="launch-video"><iframe src="https://www.youtube-nocookie.com/embed/WvjE1g93IBo" title="MOVA launch film" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
             <div class="lh-meta"><img src="images/logos/mova-cream.png" alt="MOVA" class="lh-logo"><div><b>Western Europe launch</b><span>Berlin · April 2025</span></div></div>
           </div>
           <a class="lh-card lh-row" href="https://www.segway.co.nz/blogs/blog/segway-nz-goes-to-france-for-navimow-x3-series-eu-launch" target="_blank" rel="noopener">
@@ -663,9 +663,6 @@ window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFram
 </script>
 <script>
 window.addEventListener('load',function(){var go=function(){document.querySelectorAll('img[loading="lazy"]').forEach(function(i){i.loading='eager';});};if(window.requestIdleCallback){requestIdleCallback(go,{timeout:1500});}else{setTimeout(go,300);}});
-</script>
-<script>
-document.querySelectorAll('.yt-facade').forEach(function(f){f.addEventListener('click',function(){var id=f.dataset.yt;f.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&modestbranding=1" title="MOVA launch film" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';f.classList.add('on');});});
 </script>
 </body>
 </html>
