@@ -902,3 +902,19 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .proj-digital .sd { width: 217px !important; height: 470px !important; transform: scale(.6) !important; border-radius: 40px !important; padding-top: 36px !important; }
 .proj-digital .sd::before { top: 10px !important; width: 74px !important; height: 20px !important; margin-left: -37px !important; }
 .proj .feed-tabs button { font-size: .74rem !important; padding: 0 10px !important; } .proj .feed-tabs { gap: 5px !important; }
+
+/* feed + reels as two balanced panels */
+.proj .proj-cars { grid-template-columns: minmax(0,1.05fr) minmax(0,2.6fr) !important; column-gap: 20px !important; align-items: stretch !important; }
+.proj .proj-cars > div { background: #f8f7fc; border-radius: 22px; padding: 22px 22px 20px; display: flex; flex-direction: column; }
+.proj .proj-cars > div:first-child { align-items: center; text-align: center; }
+.proj .proj-cars > div:first-child .programme-k { align-self: flex-start; }
+.proj .proj-cars > div:first-child .feed-tabs { order: 1; margin: 0 0 18px !important; justify-content: center; }
+.proj .proj-cars > div:first-child .igp-one { order: 2; display: flex; flex-direction: column; align-items: center; margin: auto 0 !important; }
+.proj .phones .car-track { gap: 20px !important; }
+.proj .phones .phone { flex: 0 0 calc((100% - 40px) / 3) !important; }
+.proj .phones { margin-top: 0 !important; flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.proj .phones .car-nav { justify-content: center; margin-top: 14px !important; }
+.proj .phones .car-slide figcaption, .igp-one .feed-cap { min-height: 0 !important; text-align: center; }
+.igp-one .ig-phone { box-shadow: 0 24px 40px -24px rgba(29,27,47,.45) !important; }
+@media (max-width: 900px) { .proj .proj-cars { grid-template-columns: 1fr !important; row-gap: 16px; } }
+.igp-one .ig-phone { text-align: left !important; }
