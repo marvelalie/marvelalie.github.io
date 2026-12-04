@@ -1045,3 +1045,14 @@ html { scroll-padding-top: 84px; }
 .hero-v .hero-cta { animation-delay: .82s !important; }
 .hero-v .hero-band { animation-delay: 1s !important; }
 @media (prefers-reduced-motion: reduce) { #hero-name .ln-i { animation: none !important; } }
+/* ===== slower, more visible landing entrance (about 3.5s in total) ===== */
+.hero-v .blob { animation-duration: 2.8s, 16s !important; }
+.hero-v .role { animation: inTrack 1.6s var(--ease) .3s both !important; }
+#hero-name .ln-i { animation-duration: 1.8s !important; }
+#hero-name .ln:nth-child(1) .ln-i { animation-delay: .7s !important; }
+#hero-name .ln:nth-child(2) .ln-i { animation-delay: 1.05s !important; }
+.hero-v #hero-name .dot { animation-duration: .9s !important; animation-delay: 2.4s !important; }
+.hero-v .hero-line { animation-duration: 1.4s !important; animation-delay: 1.9s !important; }
+.hero-v .hero-cta { animation-duration: 1.4s !important; animation-delay: 2.2s !important; }
+.hero-v .hero-band { animation-duration: 1.6s !important; animation-delay: 2.5s !important; }
+.nav { animation-duration: 1.2s !important; }
