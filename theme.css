@@ -918,3 +918,8 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .igp-one .ig-phone { box-shadow: 0 24px 40px -24px rgba(29,27,47,.45) !important; }
 @media (max-width: 900px) { .proj .proj-cars { grid-template-columns: 1fr !important; row-gap: 16px; } }
 .igp-one .ig-phone { text-align: left !important; }
+
+/* IG phone: grid always fills to the bottom edge, no white strip */
+.igp-one .ig-phone { display: flex !important; flex-direction: column !important; background: #fff; }
+.igp-one .ig-grid { flex: 1 1 auto; min-height: 0; margin: 0 !important; overflow: hidden; background: #111; }
+.igp-one .ig-grid img { width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: top center !important; }
