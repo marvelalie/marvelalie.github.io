@@ -1004,3 +1004,7 @@ html { scroll-padding-top: 84px; }
 .proj-digital .sd { width: 217px !important; height: 469px !important; transform: scale(.599) !important; border-radius: 30px !important; padding-top: 34px !important; }
 .proj-digital .sd::before { top: 0 !important; width: 88px !important; height: 18px !important; margin-left: -44px !important; border-radius: 0 0 12px 12px !important; background: #111 !important; }
 .proj-digital .sd::after { content: ""; position: absolute; top: 6px; left: 50%; width: 22px; height: 3px; margin-left: -16px; border-radius: 2px; background: #333; z-index: 5; }
+/* strength cards: every title takes two lines, so all descriptions start on the same line */
+.strength h2 { min-height: 2.2em; display: flex; align-items: flex-start; line-height: 1.1 !important; margin-bottom: 14px !important; }
+.strength .s-what { margin-top: 0 !important; }
+@media (max-width: 760px) { .strength h2 { min-height: 0; } }
