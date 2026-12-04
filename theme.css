@@ -1032,3 +1032,16 @@ html { scroll-padding-top: 84px; }
 .hero-v .blob.b3 { animation-delay: .3s, 2s; animation-duration: 1.8s, 22s; }
 .nav { animation: inFade .8s ease both; }
 @media (prefers-reduced-motion: reduce) { .hero-v .role, .hero-v #hero-name, .hero-v #hero-name .dot, .hero-v .hero-line, .hero-v .hero-cta, .hero-v .hero-band, .hero-v .blob, .nav { animation: none !important; } }
+
+/* ===== hero: line-by-line mask reveal (whole lines, no letter effects) ===== */
+.hero-v #hero-name { animation: none !important; }
+#hero-name .ln { display: block; overflow: hidden; padding: .02em 0 .14em; margin-bottom: -.14em; }
+#hero-name .ln-i { display: inline-block; animation: lnUp 1.15s cubic-bezier(.19,1,.22,1) both; will-change: transform; }
+#hero-name .ln:nth-child(1) .ln-i { animation-delay: .2s; }
+#hero-name .ln:nth-child(2) .ln-i { animation-delay: .34s; }
+@keyframes lnUp { from { transform: translate3d(0,110%,0); } to { transform: none; } }
+.hero-v #hero-name .dot { animation-delay: 1.15s !important; }
+.hero-v .hero-line { animation-delay: .7s !important; }
+.hero-v .hero-cta { animation-delay: .82s !important; }
+.hero-v .hero-band { animation-delay: 1s !important; }
+@media (prefers-reduced-motion: reduce) { #hero-name .ln-i { animation: none !important; } }
