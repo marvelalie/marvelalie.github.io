@@ -1013,7 +1013,7 @@ html { scroll-padding-top: 84px; }
 .programme-link:hover, .job-co a:hover, .tile-link:hover, .job-co a, .programme-link { text-decoration: none !important; }
 
 /* ===== landing intro: a short, calm entrance sequence on first open ===== */
-.hx { opacity: 1 !important; transform: none !important; transition: none !important; }
+.hx { transition: none !important; }
 @keyframes inUp { from { opacity: 0; transform: translate3d(0,22px,0); } to { opacity: 1; transform: none; } }
 @keyframes inFade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes inTrack { from { opacity: 0; letter-spacing: .6em; } to { opacity: 1; } }
@@ -1056,3 +1056,6 @@ html { scroll-padding-top: 84px; }
 .hero-v .hero-cta { animation-duration: 1.4s !important; animation-delay: 2.2s !important; }
 .hero-v .hero-band { animation-duration: 1.6s !important; animation-delay: 2.5s !important; }
 .nav { animation-duration: 1.2s !important; }
+
+/* entrance waits for the first real paint (fonts ready), so visitors actually see it */
+html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.hero-go) .hero-v .dot, html:not(.hero-go) .hero-v .hero-line, html:not(.hero-go) .hero-v .hero-cta, html:not(.hero-go) .hero-v .hero-band, html:not(.hero-go) .hero-v .blob, html:not(.hero-go) .nav { animation-play-state: paused !important; }
