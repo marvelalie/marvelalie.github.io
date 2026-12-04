@@ -1008,3 +1008,27 @@ html { scroll-padding-top: 84px; }
 .strength h2 { min-height: 2.2em; display: flex; align-items: flex-start; line-height: 1.1 !important; margin-bottom: 14px !important; }
 .strength .s-what { margin-top: 0 !important; }
 @media (max-width: 760px) { .strength h2 { min-height: 0; } }
+
+/* ===== single underline on links (no double line on hover) ===== */
+.programme-link:hover, .job-co a:hover, .tile-link:hover, .job-co a, .programme-link { text-decoration: none !important; }
+
+/* ===== landing intro: a short, calm entrance sequence on first open ===== */
+.hx { opacity: 1 !important; transform: none !important; transition: none !important; }
+@keyframes inUp { from { opacity: 0; transform: translate3d(0,22px,0); } to { opacity: 1; transform: none; } }
+@keyframes inFade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes inTrack { from { opacity: 0; letter-spacing: .6em; } to { opacity: 1; } }
+@keyframes inDot { 0% { opacity: 0; transform: scale(0); } 70% { opacity: 1; transform: scale(1.25); } 100% { transform: scale(1); } }
+@keyframes inBlob { from { opacity: 0; scale: .7; } }
+@keyframes blobDrift { 0% { translate: 0 0; } 50% { translate: 3vw -2vh; } 100% { translate: -2vw 2vh; } }
+@keyframes inBand { from { opacity: 0; transform: translate3d(0,100%,0); } to { opacity: 1; transform: none; } }
+.hero-v .role { animation: inTrack 1s var(--ease) .1s both; }
+.hero-v #hero-name { animation: inUp 1.1s var(--ease) .25s both; }
+.hero-v #hero-name .dot { display: inline-block; animation: inDot .6s cubic-bezier(.34,1.56,.64,1) 1.05s both; }
+.hero-v .hero-line { animation: inUp .9s var(--ease) .55s both; }
+.hero-v .hero-cta { animation: inUp .9s var(--ease) .7s both; }
+.hero-v .hero-band { animation: inBand 1s var(--ease) .9s both; overflow: hidden; }
+.hero-v .blob { animation: inBlob 1.8s var(--ease) backwards, blobDrift 16s ease-in-out 1.8s infinite alternate; }
+.hero-v .blob.b2 { animation-delay: .15s, 1.9s; animation-duration: 1.8s, 19s; }
+.hero-v .blob.b3 { animation-delay: .3s, 2s; animation-duration: 1.8s, 22s; }
+.nav { animation: inFade .8s ease both; }
+@media (prefers-reduced-motion: reduce) { .hero-v .role, .hero-v #hero-name, .hero-v #hero-name .dot, .hero-v .hero-line, .hero-v .hero-cta, .hero-v .hero-band, .hero-v .blob, .nav { animation: none !important; } }
