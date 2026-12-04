@@ -986,3 +986,21 @@ html { scroll-padding-top: 84px; }
 .sd-bar, .sd-tabs { background: transparent !important; }
 .proj-digital .sd-bar { margin-bottom: 4px; box-shadow: 0 1px 6px rgba(32,33,36,.18) !important; }
 .sd-ai p, .sd-res p { color: #3c4043 !important; }
+
+/* ===== neatness pass ===== */
+/* strength cards: proofs sit on one shared baseline */
+.about-intro .strength .s-proof b { display: flex !important; align-items: flex-end; height: 1.05em; line-height: 1 !important; }
+.about-intro .strength .s-proof b.s-sm { font-size: inherit !important; }
+.about-intro .strength .s-proof b.s-sm { font-size: clamp(1.5rem, 2.4vw, 2.1rem) !important; height: calc(clamp(2.6rem, 4.6vw, 3.6rem) * 1.05); }
+/* approach steps: titles reserve two lines so every description starts on the same line */
+.dg-steps li b { display: block; min-height: 2.5em; line-height: 1.25 !important; }
+/* IG grid: no scaling, crisp even gutters like the real app */
+.igp-one .ig-grid img { transform: none !important; }
+.ig-cells span { box-sizing: border-box; }
+.ig-cells span:nth-child(3n+1), .ig-cells span:nth-child(3n+2) { border-right: 1.5px solid #fff; }
+.ig-cells span:nth-child(-n+6) { border-bottom: 1.5px solid #fff; }
+/* search phone: same frame as the other phones (black bezel + notch) */
+.proj-digital .dg-phone { width: 144px !important; height: 296px !important; padding: 7px !important; border-radius: 26px !important; background: #111 !important; }
+.proj-digital .sd { width: 217px !important; height: 469px !important; transform: scale(.599) !important; border-radius: 30px !important; padding-top: 34px !important; }
+.proj-digital .sd::before { top: 0 !important; width: 88px !important; height: 18px !important; margin-left: -44px !important; border-radius: 0 0 12px 12px !important; background: #111 !important; }
+.proj-digital .sd::after { content: ""; position: absolute; top: 6px; left: 50%; width: 22px; height: 3px; margin-left: -16px; border-radius: 2px; background: #333; z-index: 5; }
