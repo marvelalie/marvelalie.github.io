@@ -1059,3 +1059,11 @@ html { scroll-padding-top: 84px; }
 
 /* entrance waits for the first real paint (fonts ready), so visitors actually see it */
 html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.hero-go) .hero-v .dot, html:not(.hero-go) .hero-v .hero-line, html:not(.hero-go) .hero-v .hero-cta, html:not(.hero-go) .hero-v .hero-band, html:not(.hero-go) .hero-v .blob, html:not(.hero-go) .nav { animation-play-state: paused !important; }
+
+/* About: one clear paragraph, no extra headline */
+.about-lead.about-sm { font-size: clamp(1.3rem, 2vw, 1.7rem) !important; line-height: 1.45 !important; font-weight: 500 !important; max-width: 46ch; margin-bottom: 8px !important; }
+.about-intro .strength .s-proof b { white-space: nowrap; }
+/* work experience: tighter, even spacing */
+.did li { line-height: 1.55 !important; padding: 3px 0 3px 22px !important; }
+.did li + li { margin-top: 6px !important; }
+.job .agenda-wrap, .job .launch-film { margin-top: 22px !important; }
