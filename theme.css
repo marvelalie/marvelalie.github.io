@@ -923,3 +923,7 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .igp-one .ig-phone { display: flex !important; flex-direction: column !important; background: #fff; }
 .igp-one .ig-grid { flex: 1 1 auto; min-height: 0; margin: 0 !important; overflow: hidden; background: #111; }
 .igp-one .ig-grid img { width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: top center !important; }
+
+/* any sub-pixel gap under the grid shows the black frame, never white */
+.igp-one .ig-phone { background: linear-gradient(#fff, #fff) no-repeat top / 100% 60%, #111 !important; }
+.igp-one .ig-grid img { transform: scale(1.01); transform-origin: top center; }
