@@ -879,3 +879,15 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .s-link a { text-decoration: none; }
 .s-link b { font-size: clamp(1.5rem, 2.3vw, 2rem) !important; letter-spacing: -.02em; line-height: 1.15; }
 .s-link a:hover b { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
+
+/* feed + reels: 4 evenly spaced phones, tops/captions/controls on the same lines */
+.proj .proj-cars { grid-template-columns: minmax(0,1fr) minmax(0,3fr) !important; column-gap: 24px !important; }
+.proj .phones .car-track { gap: 24px !important; }
+.proj .phones .phone { flex: 0 0 calc((100% - 48px) / 3) !important; }
+.proj .proj-cars > div:first-child { display: flex; flex-direction: column; }
+.proj .proj-cars > div:first-child .feed-tabs { order: 3; margin: 12px 0 0 !important; flex-wrap: nowrap; gap: 4px !important; }
+.proj .proj-cars > div:first-child .igp-one { order: 2; }
+.proj .feed-tabs button { white-space: nowrap; font-size: .72rem !important; padding: 7px 9px !important; }
+.proj .phones .car-slide figcaption, .igp-one .feed-cap { min-height: 2.9em; }
+.proj .phones .car-nav { margin-top: 12px !important; }
+@media (max-width: 900px) { .proj .proj-cars { grid-template-columns: 1fr !important; } }
