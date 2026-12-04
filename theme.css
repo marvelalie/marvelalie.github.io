@@ -774,3 +774,71 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .proj-digital .mb-base { margin: 0 calc(90px - 6%) 0 -6% !important; }
 .proj-digital .dg-hint { padding-right: 180px; }
 .igp-one .ig-phone { height: auto !important; padding-bottom: 0 !important; } .igp-one .ig-grid { margin-bottom: -1px; } .igp-one .ig-grid img { display: block; }
+
+/* ===== v31: equal phones, hero higher, compact PBW proof, device mockup ===== */
+/* hero: content sits higher, not vertically centred */
+.hero-v { justify-content: flex-start !important; }
+.hero-v .hero-grid { padding-top: clamp(36px, 8vh, 84px) !important; padding-bottom: 40px !important; }
+.hero-v .hero-band { margin-top: auto !important; }
+
+/* luxury feed: 4 identical phones in one aligned row */
+.proj .proj-cars { grid-template-columns: minmax(0,1fr) minmax(0,3fr) !important; column-gap: 28px !important; }
+.proj .phones .car-track { gap: 28px !important; }
+.proj .phones .phone { flex: 0 0 calc((100% - 56px) / 3) !important; }
+.proj .phones .phone img { width: 100% !important; height: auto !important; aspect-ratio: 420 / 851 !important; object-fit: contain !important; }
+.proj .phones { display: flex !important; flex-direction: column; }
+.proj .phones .car-nav { order: -1; height: 38px; margin: 0 0 16px !important; display: flex; align-items: center; gap: 14px; }
+.proj .phones .car-btn { width: 38px; height: 38px; }
+.proj .feed-tabs { height: 38px; margin: 0 0 16px !important; align-items: center; }
+.proj .feed-tabs button { height: 38px; padding: 0 14px !important; }
+.igp-one { margin: 0 !important; }
+.igp-one .ig-phone { width: 290px !important; height: 588px !important; margin: 0 !important; border: 14px solid #111 !important; border-radius: 44px !important; padding-top: 30px !important; overflow: hidden !important; box-shadow: none !important; display: block !important; }
+.igp-one .ig-phone::before { top: 0 !important; width: 118px !important; height: 22px !important; margin-left: -59px !important; border-radius: 0 0 14px 14px !important; }
+.igp-one .ig-phone::after { content: ""; position: absolute; top: 8px; left: 50%; width: 30px; height: 4px; margin-left: -22px; border-radius: 3px; background: #333; z-index: 4; }
+.igp-one .ig-top { padding: 2px 14px 4px !important; font-size: 13px !important; }
+.igp-one .ig-prof { padding: 4px 14px 2px !important; }
+.igp-one .ig-bio { padding: 4px 14px 8px !important; }
+.igp-one .ig-btns { padding: 0 14px 8px !important; }
+.igp-one .ig-btns span { padding: 5px 0 !important; }
+.igp-one .feed-cap { margin-top: 10px !important; font-size: .85rem !important; line-height: 1.5; }
+.proj .phones .car-slide figcaption { margin-top: 10px !important; font-size: .85rem !important; }
+@media (max-width: 900px) { .proj .proj-cars { grid-template-columns: 1fr !important; } .igp-one .ig-phone { zoom: .8 !important; } }
+
+/* Chain of Events proof: photo + guide on one compact row */
+.job .proof { display: block !important; }
+.job .proof > .label { margin-bottom: 14px !important; }
+.proof-row { display: grid; grid-template-columns: minmax(0,1fr) 230px; gap: 28px; align-items: start; }
+.proof-row .carousel { max-width: none !important; margin: 0 !important; }
+.proof-row .programme-k { display: flex; align-items: baseline; gap: 10px; height: 20px; margin: 0 0 10px !important; }
+.proof-row .hint { font-size: .72rem; letter-spacing: 0; text-transform: none; color: #8a879c; font-weight: 400; }
+.proof-row .car-track { gap: 12px !important; border-radius: 14px; }
+.proof-row .car-slide { flex: 0 0 100% !important; }
+.job .proof .pw-photos .car-slide img { width: 100% !important; height: 300px !important; aspect-ratio: auto !important; object-fit: cover !important; border-radius: 14px !important; }
+.pw-guide .car-slide { display: block; text-decoration: none; }
+.pw-guide .car-slide img { display: block; width: 100%; height: 300px !important; aspect-ratio: auto !important; object-fit: cover; object-position: top; border-radius: 14px !important; border: 1px solid var(--line); background: #fff; }
+.proof-row figcaption, .pw-guide .pg-cap { display: block; margin-top: 10px !important; font-size: .82rem !important; color: #6b6880; line-height: 1.4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.proof-row .car-nav { margin-top: 10px !important; }
+.job .proof .links { margin-top: 18px !important; }
+@media (max-width: 700px) { .proof-row { grid-template-columns: 1fr; } .pw-guide { max-width: 230px; } }
+
+/* website project: MacBook with phone resting on its front-right corner */
+.proj-digital .dg-top { grid-template-columns: minmax(0,1fr) minmax(0,1.25fr) !important; gap: 44px !important; align-items: center !important; }
+.proj-digital .dg-devices { position: relative !important; padding: 0 0 34px !important; }
+.proj-digital .dg-browser.macbook { margin: 0 46px 0 22px !important; padding: 12px 10px 14px !important; border-radius: 16px 16px 3px 3px !important; }
+.proj-digital .dg-browser.macbook .dg-scroll { height: auto !important; aspect-ratio: 16 / 10 !important; border-radius: 3px !important; }
+.proj-digital .mb-base { height: 12px !important; margin: 0 26px 0 0 !important; border-radius: 2px 2px 14px 14px !important; }
+.proj-digital .dg-phone { position: absolute !important; right: 0 !important; bottom: 4px !important; width: 136px !important; padding: 5px !important; border-radius: 24px !important; box-shadow: 0 24px 40px -16px rgba(29,27,47,.55) !important; }
+.proj-digital .sd { zoom: .66 !important; height: 410px !important; border-radius: 30px !important; }
+.proj-digital .dg-hint { padding: 0 160px 0 22px !important; margin-top: 18px !important; font-size: .76rem !important; }
+@media (max-width: 900px) { .proj-digital .dg-top { grid-template-columns: 1fr !important; } }
+@media (max-width: 600px) { .proj-digital .dg-browser.macbook { margin: 0 !important; } .proj-digital .mb-base { margin: 0 -4% !important; } .proj-digital .dg-hint { padding: 0 !important; } }
+.hero-v { min-height: 0 !important; }
+.hero-v .hero-grid { padding-top: clamp(40px, 7vh, 72px) !important; padding-bottom: clamp(56px, 9vh, 88px) !important; }
+.proj .feed-tabs { gap: 6px !important; flex-wrap: nowrap !important; }
+.proj .feed-tabs button { white-space: nowrap; font-size: .8rem !important; padding: 0 12px !important; }
+.igp-one .ig-top { padding: 6px 14px 6px !important; }
+.igp-one .ig-bio { padding: 4px 14px 11px !important; }
+.igp-one .ig-btns { padding: 0 14px 11px !important; }
+.proj-digital .dg-devices { padding-bottom: 0 !important; }
+.proj-digital .dg-phone { bottom: 14px !important; }
+.proj-digital .dg-hint { padding-right: 170px !important; margin-top: 16px !important; }
