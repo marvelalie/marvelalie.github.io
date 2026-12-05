@@ -17,7 +17,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b2519'/%3E%3Cpath fill='%23e9c98f' d='M16 6l2.6 6.4 6.9.5-5.3 4.4 1.7 6.7L16 20.3l-5.9 3.7 1.7-6.7-5.3-4.4 6.9-.5z'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/inter-tight-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-tight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=6">
+<link rel="stylesheet" href="site.css?v=7">
 <script>(function(){var d=document.documentElement,done=false;function go(){if(done)return;done=true;requestAnimationFrame(function(){requestAnimationFrame(function(){d.classList.add('hero-go');});});}
 if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{window.addEventListener('load',go);}setTimeout(go,1800);})();</script>
 </head>
@@ -366,7 +366,7 @@ if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{win
       <div class="proj-head">
         <p class="label">Client proposal · Instagram &amp; TikTok</p>
         <h3>UGC-style content for a luxury fashion brand</h3>
-        <p class="proj-text">A content proposal for a fashion brand: keep the premium look, but bring in real-life, UGC-style moments in the feed and short videos so the brand feels more authentic.</p>
+        <p class="proj-text">A content strategy proposal for a luxury fashion brand: keep the premium look, but bring in real-life, UGC-style moments in the feed and short videos so the brand feels more authentic.</p>
       </div>
       <div class="proj-cars">
         <div>
@@ -571,7 +571,7 @@ if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{win
   var hero=document.querySelector('.hero');
   if(hero&&fine&&!calm){hero.addEventListener('mousemove',function(e){var r=hero.getBoundingClientRect();hero.style.setProperty('--mx',(e.clientX-r.left)+'px');hero.style.setProperty('--my',(e.clientY-r.top)+'px');});}
   var top=document.querySelector('.to-top');
-  var bar=top.querySelector('.tt-bar'),lab=top.querySelector('.tt-label'),secs=[].slice.call(document.querySelectorAll('section[id]')),names={about:'About',experience:'Experience',projects:'Projects',education:'Education',contact:'Contact'},C=2*Math.PI*21,tk=false;
+  var bar=top.querySelector('.tt-bar'),lab=top.querySelector('.tt-label'),secs=[].slice.call(document.querySelectorAll('section[id], footer[id], #contact')),names={about:'About',experience:'Experience',projects:'Projects',education:'Education',contact:'Contact'},C=2*Math.PI*21,tk=false;
   bar.style.strokeDasharray=C;
   function upd(){tk=false;var h=document.documentElement.scrollHeight-innerHeight,p=h>0?Math.min(scrollY/h,1):0;bar.style.strokeDashoffset=(C*(1-p)).toFixed(1);top.classList.toggle('show',scrollY>700);var cur='';secs.forEach(function(s){if(s.getBoundingClientRect().top<innerHeight*.45&&names[s.id])cur=names[s.id];});if(lab.textContent!==cur){lab.textContent=cur;top.classList.toggle('has-label',!!cur);}}
   addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(upd);}},{passive:true});addEventListener('resize',upd);upd();

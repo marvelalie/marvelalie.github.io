@@ -1167,3 +1167,14 @@ html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.he
 
 .dg-proof { display: inline-flex; align-items: center; gap: 10px; margin: 6px 0 0 !important; padding: 10px 16px; border-radius: 999px; background: #eef7f2; color: #1f6b4f !important; font-size: .9rem !important; font-weight: 600; line-height: 1.35 !important; }
 .dg-proof-ic { color: #12a17a; }
+/* ===== landing entrance: visible but quicker (about 2.2s in total) ===== */
+.hero-v .blob { animation-duration: 1.8s, 16s !important; }
+.hero-v .role { animation: inTrack 1.1s var(--ease) .15s both !important; }
+#hero-name .ln-i { animation-duration: 1.25s !important; }
+#hero-name .ln:nth-child(1) .ln-i { animation-delay: .35s !important; }
+#hero-name .ln:nth-child(2) .ln-i { animation-delay: .55s !important; }
+.hero-v .hero-line { animation-duration: 1s !important; animation-delay: 1.05s !important; }
+.hero-v .hero-cta { animation-duration: 1s !important; animation-delay: 1.25s !important; }
+.hero-v #hero-name .dot { animation-duration: .7s !important; animation-delay: 1.45s !important; }
+.hero-v .hero-band { animation-duration: 1.1s !important; animation-delay: 1.45s !important; }
+.nav { animation-duration: .8s !important; }
