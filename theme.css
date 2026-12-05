@@ -1164,3 +1164,6 @@ html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.he
   .proj-digital .dg-hint { font-size: .72rem !important; }
 }
 @media (max-width: 600px) { .proj-digital .dg-phone { display: block !important; } }
+
+.dg-proof { display: inline-flex; align-items: center; gap: 10px; margin: 6px 0 0 !important; padding: 10px 16px; border-radius: 999px; background: #eef7f2; color: #1f6b4f !important; font-size: .9rem !important; font-weight: 600; line-height: 1.35 !important; }
+.dg-proof-ic { color: #12a17a; }
