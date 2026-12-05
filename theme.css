@@ -1236,3 +1236,4 @@ html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.he
 /* laptop screen: no light hairline on the edges (subpixel bleed) */
 .proj-digital .dg-browser.macbook .dg-scroll { background: #12291b !important; }
 .proj-digital .dg-browser.macbook .dg-scroll img { display: block; width: calc(100% + 2px) !important; max-width: none !important; margin-left: -1px !important; }
+.intro .worked .lm img.h-mova { height: 19px !important; }
