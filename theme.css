@@ -1109,3 +1109,23 @@ html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.he
 .proj-digital .dg-phone { position: absolute !important; right: 30px !important; bottom: 64px !important; box-shadow: 0 30px 50px -26px rgba(29,27,47,.6) !important; }
 .proj-digital .dg-hint { position: relative; z-index: 1; margin: 22px 0 0 !important; padding: 0 !important; text-align: center; font-size: .78rem !important; color: #7a7690; }
 .proj-digital .dg-devices { padding-top: 96px !important; } .proj-digital .dg-devices::after { bottom: 56px; }
+/* ===== device stage polish ===== */
+.proj-digital .dg-devices { padding: 70px 34px 24px !important; border: 1px solid rgba(79,70,229,.08); background:
+  radial-gradient(55% 60% at 30% 35%, rgba(79,70,229,.16), transparent 70%),
+  radial-gradient(40% 50% at 88% 75%, rgba(232,85,63,.14), transparent 70%),
+  radial-gradient(35% 40% at 70% 10%, rgba(255,200,87,.16), transparent 70%),
+  linear-gradient(180deg, #f5f3fd, #fbf8f3) !important; }
+.proj-digital .dg-devices::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(29,27,47,.09) 1px, transparent 1px); background-size: 16px 16px; -webkit-mask-image: radial-gradient(70% 70% at 50% 45%, #000, transparent 85%); mask-image: radial-gradient(70% 70% at 50% 45%, #000, transparent 85%); pointer-events: none; z-index: 0; }
+/* laptop: slim dark bezel, soft glass glare, brushed-aluminium base */
+.proj-digital .dg-browser.macbook { background: linear-gradient(#1b1b20, #0c0c0f) !important; padding: 10px 9px 12px !important; border-radius: 14px 14px 3px 3px !important; box-shadow: 0 0 0 1px #2a2a30 inset, 0 30px 50px -30px rgba(29,27,47,.55) !important; }
+.proj-digital .dg-browser.macbook::after { content: ""; position: absolute; inset: 10px 9px 12px; border-radius: 3px; background: linear-gradient(115deg, rgba(255,255,255,.14) 0%, rgba(255,255,255,0) 32%); pointer-events: none; z-index: 2; }
+.proj-digital .mb-base { height: 11px !important; border-radius: 1px 1px 12px 12px !important; background: linear-gradient(#f4f4f6 0%, #dcdce1 40%, #b9b9c0 100%) !important; box-shadow: 0 1px 0 #fff inset, 0 14px 24px -14px rgba(29,27,47,.5) !important; }
+.proj-digital .mb-base span { height: 5px !important; background: linear-gradient(#cfcfd5, #babac1) !important; }
+/* phone: slim edge highlight, side buttons, glass glare */
+.proj-digital .dg-phone { background: linear-gradient(145deg, #2a2a30, #0e0e11 40%) !important; box-shadow: 0 0 0 1px #3a3a42 inset, 0 30px 50px -24px rgba(29,27,47,.6) !important; overflow: visible !important; }
+.proj-digital .dg-phone::before { content: ""; position: absolute; right: -2px; top: 78px; width: 3px; height: 38px; border-radius: 0 2px 2px 0; background: #26262c; }
+.proj-digital .dg-phone::after { content: ""; position: absolute; left: -2px; top: 64px; width: 3px; height: 22px; border-radius: 2px 0 0 2px; background: #26262c; box-shadow: 0 30px 0 #26262c; }
+.proj-digital .dg-phone .sd { box-shadow: none !important; }
+.proj-digital .dg-devices::after { bottom: 54px; height: 22px; left: 6%; right: 6%; }
+.proj-digital .dg-hint { color: #8a8799 !important; letter-spacing: .01em; }
+.proj-digital .dg-devices { padding-top: 104px !important; }
