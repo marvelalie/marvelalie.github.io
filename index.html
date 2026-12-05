@@ -17,7 +17,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b2519'/%3E%3Cpath fill='%23e9c98f' d='M16 6l2.6 6.4 6.9.5-5.3 4.4 1.7 6.7L16 20.3l-5.9 3.7 1.7-6.7-5.3-4.4 6.9-.5z'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/inter-tight-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-tight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=8">
+<link rel="stylesheet" href="site.css?v=10">
 <script>(function(){var d=document.documentElement,done=false;function go(){if(done)return;done=true;requestAnimationFrame(function(){requestAnimationFrame(function(){d.classList.add('hero-go');});});}
 if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{window.addEventListener('load',go);}setTimeout(go,700);})();</script>
 </head>
@@ -239,9 +239,8 @@ if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{win
 
       <div class="job-body">
         <ul class="did">
-          <li>Supported media relations for <strong>2 product launches</strong>: MOVA’s launch event in Berlin and Segway Navimow in Chantilly.</li>
+          <li>Supported media relations and prepared press kits for <strong>2 product launches</strong>: MOVA in Berlin and Segway Navimow in Chantilly.</li>
           <li>Coordinated <strong>220+ international journalists and influencers</strong>: invitations, ticketing, travel and on-site logistics.</li>
-          <li>Prepared press kits and launch communications for both events.</li>
           <li>Compiled <strong>monthly PR reports</strong> for the client: coverage, media tiers and best-of clippings.</li>
           <li>Scouted <strong>20+ demo locations</strong> for a Segway Navimow partner campaign.</li>
         </ul>
@@ -275,9 +274,8 @@ if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{win
 
       <div class="job-body">
         <ul class="did">
-          <li>Managed the association’s <strong>Instagram</strong>: event posters, stories and short recap videos.</li>
+          <li>Managed the association’s <strong>Instagram</strong>: event posters, stories and recap videos, designed in Canva and edited in CapCut.</li>
           <li>Planned a <strong>content calendar each semester</strong> so every event had a teaser, a reminder and a recap.</li>
-          <li>Designed the visuals in Canva and edited the videos in CapCut.</li>
           <li>Worked with <strong>local venues</strong> to host regular events for international students.</li>
           <li>Welcomed new members each semester and promoted events online and on campus.</li>
         </ul>
@@ -472,9 +470,10 @@ if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{win
   })();
   document.querySelectorAll('[data-carousel]').forEach(function (car) {
     var track = car.querySelector('.car-track'), slides = track.children, count = car.querySelector('.car-count');
+    function pos(k) { return slides[k].offsetLeft - slides[0].offsetLeft; }
     function idx() {
       var best = 0;
-      for (var k = 0; k < slides.length; k++) if (Math.abs(slides[k].offsetLeft - track.scrollLeft) < Math.abs(slides[best].offsetLeft - track.scrollLeft)) best = k;
+      for (var k = 0; k < slides.length; k++) if (Math.abs(pos(k) - track.scrollLeft) < Math.abs(pos(best) - track.scrollLeft)) best = k;
       return best;
     }
     function upd() { if (count) count.textContent = (idx() + 1) + ' / ' + slides.length; }
@@ -484,7 +483,7 @@ if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{win
         var i = idx() + dir;
         if (dir > 0 && atEnd) i = 0;
         if (i < 0) i = slides.length - 1;
-        track.scrollTo({ left: slides[i].offsetLeft, behavior: 'smooth' });
+        track.scrollTo({ left: pos(i), behavior: 'smooth' });
       });
     });
     track.addEventListener('scroll', function () { window.requestAnimationFrame(upd); });
