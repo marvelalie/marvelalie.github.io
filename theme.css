@@ -1221,3 +1221,11 @@ html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.he
 .proj-digital .dg-meta li:nth-child(n+3) { grid-column: 1 / -1; }
 .proj-digital .dg-meta li { white-space: nowrap; }
 @media (max-width: 420px) { .proj-digital .dg-meta li { white-space: normal; } }
+/* project facts: back to 2 columns, sized to their content so every value stays on one line */
+.proj-digital .dg-meta li:nth-child(n+3) { grid-column: auto !important; }
+.proj-digital .dg-meta { grid-template-columns: max-content max-content !important; column-gap: 40px !important; }
+.proj-digital .dg-meta li { font-size: .95rem !important; }
+.proj-digital .dg-top { grid-template-columns: minmax(0,1.12fr) minmax(0,1.3fr) !important; }
+@media (max-width: 900px) { .proj-digital .dg-top { grid-template-columns: 1fr !important; } }
+@media (max-width: 480px) { .proj-digital .dg-meta { grid-template-columns: 1fr 1fr !important; column-gap: 20px !important; } .proj-digital .dg-meta li { white-space: normal !important; } }
+.proj-digital .dg-meta { column-gap: 28px !important; } .proj-digital .dg-meta li { font-size: .88rem !important; }
