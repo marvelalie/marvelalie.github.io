@@ -1233,3 +1233,6 @@ html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.he
 .proof-row .pw-photos .car-track { gap: 48px !important; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; border-radius: 12px; }
 .proof-row .pw-photos .car-slide { flex: 0 0 100% !important; scroll-snap-align: start; scroll-snap-stop: always; }
 .job .proof .pw-photos .car-slide img { object-position: center !important; }
+/* laptop screen: no light hairline on the edges (subpixel bleed) */
+.proj-digital .dg-browser.macbook .dg-scroll { background: #12291b !important; }
+.proj-digital .dg-browser.macbook .dg-scroll img { display: block; width: calc(100% + 2px) !important; max-width: none !important; margin-left: -1px !important; }
