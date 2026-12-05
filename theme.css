@@ -1215,3 +1215,4 @@ html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.he
 /* strength numbers: original script style, identical box for all three */
 .strength .s-num { display: block !important; height: 56px !important; line-height: 56px !important; font-size: 3rem !important; overflow: visible; }
 .strength:nth-child(n) .s-num { font-size: 3rem !important; }
+.strength .s-num, .strength:nth-child(n) .s-num { font-size: 2.3rem !important; height: 44px !important; line-height: 44px !important; }
