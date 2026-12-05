@@ -1196,3 +1196,21 @@ html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.he
 .igp-one .ig-grid img { transform: scale(1.012) !important; transform-origin: right top !important; }
 /* AI Overview proof: tidy one-line note instead of a big pill */
 .dg-proof { display: flex !important; border-radius: 12px !important; padding: 12px 16px !important; border-left: 3px solid #12a17a; font-size: .88rem !important; }
+
+/* strength numbers: one even size (clean numerals instead of uneven script digits) */
+.strength .s-num { font-family: "Inter Tight", system-ui, sans-serif !important; font-style: normal !important; font-weight: 600 !important; font-size: .95rem !important; letter-spacing: .08em !important; line-height: 1 !important; font-variant-numeric: tabular-nums; display: inline-flex; align-items: center; height: 30px; padding: 0 12px; border-radius: 999px; background: rgba(255,255,255,.7); margin-bottom: 18px !important; }
+
+/* contact: twinkling star + background colour drift when in view */
+.contact { background-size: 180% 180% !important; background-position: 0% 0% !important; transition: background-position 3.5s var(--ease) !important; }
+.contact.in-view { background-position: 100% 100% !important; }
+.contact-star { display: inline-block; animation: twinkle 2.8s ease-in-out infinite; }
+@keyframes twinkle { 0%,100% { transform: scale(1) rotate(0deg); opacity: .85; } 50% { transform: scale(1.35) rotate(45deg); opacity: 1; filter: drop-shadow(0 0 10px rgba(255,200,87,.8)); } }
+/* footer row */
+.contact .foot { display: flex; justify-content: center; align-items: center; gap: 22px; flex-wrap: wrap; margin-top: 56px; font-size: .9rem; color: rgba(255,255,255,.8); }
+.foot-links { display: inline-flex; gap: 18px; }
+.foot-links a { display: inline-flex; align-items: center; gap: 7px; color: #fff; text-decoration: none; opacity: .85; transition: opacity .2s; }
+.foot-links a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 3px; }
+.foot-ic { width: 15px; height: 15px; fill: currentColor; }
+@media (prefers-reduced-motion: reduce) { .contact-star { animation: none; } .contact { transition: none !important; } }
+.contact { background-image: linear-gradient(135deg, #3730a3 0%, #4f46e5 30%, #7c3aed 55%, #4f46e5 80%, #3730a3 100%) !important; background-size: 220% 220% !important; }
+.strength .s-num { align-self: flex-start !important; width: fit-content !important; }

@@ -17,7 +17,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b2519'/%3E%3Cpath fill='%23e9c98f' d='M16 6l2.6 6.4 6.9.5-5.3 4.4 1.7 6.7L16 20.3l-5.9 3.7 1.7-6.7-5.3-4.4 6.9-.5z'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/inter-tight-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-tight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=11">
+<link rel="stylesheet" href="site.css?v=12">
 <script>(function(){var d=document.documentElement,done=false;function go(){if(done)return;done=true;requestAnimationFrame(function(){requestAnimationFrame(function(){d.classList.add('hero-go');});});}
 if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{window.addEventListener('load',go);}setTimeout(go,700);})();</script>
 </head>
@@ -317,7 +317,7 @@ if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{win
         <div class="proj-head dg-text">
           <p class="label">Client project · Website &amp; SEO</p>
           <h3>From referrals to search</h3>
-          <ul class="dg-meta"><li><span>Sector</span>Industrial B2B</li><li><span>Market</span>Indonesia</li><li><span>Role</span>Project lead</li><li><span>Scope</span>Website, SEO &amp; local visibility</li></ul>
+          <ul class="dg-meta"><li><span>Sector</span>Industrial B2B</li><li><span>Market</span>Indonesia</li><li><span>Role</span>Marketing &amp; Business Development</li><li><span>Scope</span>Website, SEO &amp; local visibility</li></ul>
           <div class="dg-story">
             <p><span class="programme-k">The challenge</span>An established supplier of heat-exchanger parts, trusted by factories but with no digital presence. New business depended on referrals, while buyers were already searching online.</p>
             <p><span class="programme-k">The outcome</span>A complete online presence that lets new buyers find, evaluate and contact the business directly, without relying on referrals.</p>
@@ -452,7 +452,7 @@ if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{win
       <button type="button" class="btn btn-ghost copy-email" data-email="marvela.rusly@gmail.com"><svg class="btn-ic"><use href="#i-mail"/></svg><span>Copy email</span></button>
       <a class="btn btn-ghost" href="https://cal.com/marvela-rusly-sqdmc9/15min" target="_blank" rel="noopener" data-goatcounter-click="click-book-call"><svg class="btn-ic"><use href="#i-clock"/></svg>Schedule a quick chat</a>
     </div>
-    <p class="foot">© 2026 Marvela Rusly</p>
+    <div class="foot"><span>© 2026 Marvela Rusly</span><span class="foot-links"><a href="https://www.linkedin.com/in/marvelarusly/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="foot-ic"><use href="#si-linkedin"/></svg>LinkedIn</a><a href="#top" class="foot-top">Back to top ↑</a></span></div>
   </div>
 </footer>
 
@@ -662,6 +662,10 @@ window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFram
 </script>
 <script>
 window.addEventListener('load',function(){var go=function(){document.querySelectorAll('img[loading="lazy"]').forEach(function(i){i.loading='eager';});};setTimeout(function(){if(window.requestIdleCallback){requestIdleCallback(go,{timeout:2000});}else{go();}},2500);});
+</script>
+<script>
+(function(){var c=document.querySelector('.contact');if(!c)return;var top=document.querySelector('.foot-top');if(top)top.addEventListener('click',function(e){e.preventDefault();scrollTo({top:0,behavior:'smooth'});});
+if(!('IntersectionObserver' in window))return;new IntersectionObserver(function(es){es.forEach(function(e){c.classList.toggle('in-view',e.isIntersecting);});},{threshold:.25}).observe(c);})();
 </script>
 </body>
 </html>
