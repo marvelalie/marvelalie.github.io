@@ -1190,3 +1190,9 @@ html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.he
 .job-body:has(.launch-film) { grid-template-columns: minmax(0,1fr) minmax(230px, 290px) !important; column-gap: 36px !important; }
 .launch-film { min-width: 0; }
 .launch-film .lh-card, .launch-film .lh-row { max-width: 100%; }
+
+/* IG grid: no overlay lines (the photos already have their own gutters); hide the 1px light edge */
+.ig-cells span { border: 0 !important; }
+.igp-one .ig-grid img { transform: scale(1.012) !important; transform-origin: right top !important; }
+/* AI Overview proof: tidy one-line note instead of a big pill */
+.dg-proof { display: flex !important; border-radius: 12px !important; padding: 12px 16px !important; border-left: 3px solid #12a17a; font-size: .88rem !important; }
