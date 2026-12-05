@@ -1216,3 +1216,8 @@ html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.he
 .strength .s-num { display: block !important; height: 56px !important; line-height: 56px !important; font-size: 3rem !important; overflow: visible; }
 .strength:nth-child(n) .s-num { font-size: 3rem !important; }
 .strength .s-num, .strength:nth-child(n) .s-num { font-size: 2.3rem !important; height: 44px !important; line-height: 44px !important; }
+/* project facts: Role and Scope each get a full row so nothing wraps awkwardly */
+.proj-digital .dg-meta { grid-template-columns: 1fr 1fr !important; row-gap: 16px !important; }
+.proj-digital .dg-meta li:nth-child(n+3) { grid-column: 1 / -1; }
+.proj-digital .dg-meta li { white-space: nowrap; }
+@media (max-width: 420px) { .proj-digital .dg-meta li { white-space: normal; } }
