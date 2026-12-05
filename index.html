@@ -8,18 +8,16 @@
 <meta name="keywords" content="marketing, communication, social media marketing, content strategy, campaign management, PR, media relations, influencer outreach, event management, project coordination, stakeholder management, partnerships, reporting">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Marvela Rusly · Portfolio">
-<meta property="og:description" content="Campaigns, events and content, thoughtfully planned and seamlessly delivered.">
-<meta property="og:image" content="https://marvelalie.github.io/images/og.jpg">
+<meta property="og:description" content="Hands-on experience in marketing, communications and events.">
+<meta property="og:image" content="https://marvelalie.github.io/images/og.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
 <meta property="og:url" content="https://marvelalie.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b2519'/%3E%3Cpath fill='%23e9c98f' d='M16 6l2.6 6.4 6.9.5-5.3 4.4 1.7 6.7L16 20.3l-5.9 3.7 1.7-6.7-5.3-4.4 6.9-.5z'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Archivo:wght@500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=11">
-<link rel="stylesheet" href="theme.css?v=59">
+<link rel="preload" href="fonts/inter-tight-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-tight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css?v=5">
 <script>(function(){var d=document.documentElement,done=false;function go(){if(done)return;done=true;requestAnimationFrame(function(){requestAnimationFrame(function(){d.classList.add('hero-go');});});}
 if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{window.addEventListener('load',go);}setTimeout(go,1800);})();</script>
 </head>
@@ -566,7 +564,7 @@ if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{win
   if(c)c.addEventListener('click',function(){var e=c.dataset.email;(navigator.clipboard?navigator.clipboard.writeText(e):Promise.reject()).then(function(){c.querySelector('span').textContent='Copied ✓';c.classList.add('ok');setTimeout(function(){c.querySelector('span').textContent='Copy email';c.classList.remove('ok');},2000);},function(){});});
 })();
 </script>
-<button type="button" class="to-top" aria-label="Back to top">↑</button>
+<button type="button" class="to-top" aria-label="Back to top"><svg class="tt-ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" class="tt-track"/><circle cx="24" cy="24" r="21" class="tt-bar"/></svg><span class="tt-arrow" aria-hidden="true">↑</span><span class="tt-label"></span></button>
 <div class="toast" role="status" aria-live="polite"></div>
 <script>
 (function(){
@@ -574,7 +572,10 @@ if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{win
   var hero=document.querySelector('.hero');
   if(hero&&fine&&!calm){hero.addEventListener('mousemove',function(e){var r=hero.getBoundingClientRect();hero.style.setProperty('--mx',(e.clientX-r.left)+'px');hero.style.setProperty('--my',(e.clientY-r.top)+'px');});}
   var top=document.querySelector('.to-top');
-  addEventListener('scroll',function(){top.classList.toggle('show',scrollY>900);},{passive:true});
+  var bar=top.querySelector('.tt-bar'),lab=top.querySelector('.tt-label'),secs=[].slice.call(document.querySelectorAll('section[id]')),names={about:'About',experience:'Experience',projects:'Projects',education:'Education',contact:'Contact'},C=2*Math.PI*21,tk=false;
+  bar.style.strokeDasharray=C;
+  function upd(){tk=false;var h=document.documentElement.scrollHeight-innerHeight,p=h>0?Math.min(scrollY/h,1):0;bar.style.strokeDashoffset=(C*(1-p)).toFixed(1);top.classList.toggle('show',scrollY>700);var cur='';secs.forEach(function(s){if(s.getBoundingClientRect().top<innerHeight*.45&&names[s.id])cur=names[s.id];});if(lab.textContent!==cur){lab.textContent=cur;top.classList.toggle('has-label',!!cur);}}
+  addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(upd);}},{passive:true});addEventListener('resize',upd);upd();
   top.addEventListener('click',function(){scrollTo({top:0,behavior:calm?'auto':'smooth'});});
   var toast=document.querySelector('.toast'),tt;
   window.showToast=function(h){toast.innerHTML=h;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('show');},2200);};
