@@ -1229,3 +1229,7 @@ html:not(.hero-go) .hero-v .role, html:not(.hero-go) .hero-v .ln-i, html:not(.he
 @media (max-width: 900px) { .proj-digital .dg-top { grid-template-columns: 1fr !important; } }
 @media (max-width: 480px) { .proj-digital .dg-meta { grid-template-columns: 1fr 1fr !important; column-gap: 20px !important; } .proj-digital .dg-meta li { white-space: normal !important; } }
 .proj-digital .dg-meta { column-gap: 28px !important; } .proj-digital .dg-meta li { font-size: .88rem !important; }
+/* proof photos: one photo per frame, no sliver of the next one */
+.proof-row .pw-photos .car-track { gap: 48px !important; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; border-radius: 12px; }
+.proof-row .pw-photos .car-slide { flex: 0 0 100% !important; scroll-snap-align: start; scroll-snap-stop: always; }
+.job .proof .pw-photos .car-slide img { object-position: center !important; }
