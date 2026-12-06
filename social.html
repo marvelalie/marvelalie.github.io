@@ -144,6 +144,19 @@ h1,h2,h3{line-height:1.08;margin:0;font-weight:600;letter-spacing:-.02em;text-wr
 .isheet b{display:block;font-size:13.5px;margin-bottom:4px}
 .isheet p{margin:0 0 10px;font-size:12px;line-height:1.4;color:#333}
 .isheet button{width:100%;border:0;border-radius:8px;background:#efefef;padding:8px;font:600 12px -apple-system,'Helvetica Neue',Arial,sans-serif;cursor:pointer}
+.pf-top{font-size:16px!important;padding:4px 12px 8px!important}
+.pf-row{gap:12px!important;padding:2px 12px 8px!important}
+.pf-row .av{width:68px!important;height:68px!important}
+.pf-r>b{font-size:13.5px!important;margin-bottom:6px!important}
+.pf-st{justify-content:flex-start;gap:12px!important}
+.pf-st span{font-size:11px!important;white-space:nowrap}.pf-st b{font-size:14px!important;font-weight:700}
+.pf-bio{font-size:12.5px!important;line-height:1.36!important}
+.pf-btns{padding:6px 12px 10px!important;gap:6px!important}
+.pf-btns span{padding:7px 0!important;font-size:12.5px!important;border-radius:8px!important}
+.hl{gap:14px!important;padding:2px 12px 10px!important}
+.hl .av{width:56px!important;height:56px!important}
+.hl button{font-size:11px!important;gap:5px!important}
+.pf-tabs span{padding:9px 0!important}
 /* post */
 .hd{display:flex;align-items:center;gap:8px;padding:4px 12px 8px;font-weight:700;font-size:14px}
 .hd svg{width:20px;height:20px}
@@ -193,9 +206,9 @@ h1,h2,h3{line-height:1.08;margin:0;font-weight:600;letter-spacing:-.02em;text-wr
 .sfoot{flex:1;display:flex;align-items:center;gap:12px;padding:0 12px}
 .sfoot span{flex:1;border:1px solid rgba(255,255,255,.55);border-radius:22px;padding:9px 14px;font-size:12px;color:#fff}
 .sfoot svg{width:22px;height:22px}
-.loc{position:absolute;z-index:3;left:50%;top:66%;translate:-50% 0;display:flex;align-items:center;gap:4px;white-space:nowrap;background:#fff;border:0;border-radius:6px;padding:6px 10px 6px 7px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.2);font-family:inherit}
+.loc{position:absolute;z-index:3;left:50%;top:66%;translate:-50% 0;display:flex;align-items:center;gap:4px;white-space:nowrap;background:rgba(255,255,255,.28);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:0;border-radius:7px;padding:6px 10px 6px 7px;cursor:pointer;font-family:inherit}
 .loc svg{width:14px;height:14px}
-.loc b{font-size:13px;font-weight:700;text-transform:uppercase;background:linear-gradient(90deg,#9b38dc,#d82e7f 60%,#f56040);-webkit-background-clip:text;background-clip:text;color:transparent}
+.loc b{font-size:13px;font-weight:700;text-transform:uppercase;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.15)}
 .sheet{position:absolute;left:0;right:0;bottom:0;z-index:6;background:#262626;color:#fff;border-radius:14px 14px 0 0;padding:9px 14px 14px;transform:translateY(105%);transition:transform .25s cubic-bezier(.22,1,.36,1)}
 .sheet.open{transform:none}
 .sheet i{display:block;width:34px;height:4px;border-radius:2px;background:#555;margin:0 auto 10px}
@@ -280,33 +293,32 @@ h1,h2,h3{line-height:1.08;margin:0;font-weight:600;letter-spacing:-.02em;text-wr
         <div class="body">
           <div class="pf-top"><span style="gap:10px;align-items:center"><svg style="width:18px;height:18px"><use href="#i-back"/></svg>mosu.teabar</span><span><svg><use href="#i-more"/></svg></span></div>
           <div class="pf-row"><span class="av" style="background-image:url(images/content/avatar.webp)"></span><div class="pf-r"><b>Mosu Tea Bar</b><div class="pf-st"><span><b>77</b>posts</span><span><b>1,422</b>followers</span><span><b>37</b>following</span></div></div></div>
-          <div class="pf-bio"><small>Tea Room</small>Matcha bar &amp; pastries in Medan 🍵🥐<br>Open every day, 9am – 7pm<br><span class="pf-link"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>linktr.ee/teabarmosu</span></div>
+          <div class="pf-bio"><small>Tea Room</small>matcha, slowly 🍵 pastries, baked daily 🥐<br>a quiet little tea room in Medan<br>open every day · 9am – 7pm<br><span class="pf-link"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>linktr.ee/teabarmosu</span></div>
           <div class="pf-btns"><span>Follow</span><span>Message</span><span class="sq"><svg viewBox="0 0 24 24"><circle cx="10" cy="8" r="3.6" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M3.5 20c.8-3.6 3.3-5.5 6.5-5.5s5.7 1.9 6.5 5.5M18.5 8v6M15.5 11h6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span></div>
           <div class="hl">
-            <button type="button" data-story="3"><span class="av" style="background-image:url(images/content/hl-pastries.webp)"></span>Pastries</button>
-            <button type="button" data-story="1"><span class="av" style="background-image:url(images/content/hl-matcha.webp)"></span>Matcha</button>
-            <button type="button" data-story="0"><span class="av" style="background-image:url(images/content/hl-space.webp)"></span>The space</button>
-            <button type="button" data-idea="collab"><span class="av" style="background-image:url(images/content/hl-collab.webp)"></span>Collabs</button>
-            <button type="button" data-idea="pilates"><span class="av" style="background-image:url(images/content/hl-pilates.webp)"></span>Pilates</button>
-            <button type="button" data-idea="class"><span class="av" style="background-image:url(images/content/hl-class.webp)"></span>Class</button>
+            <button type="button" data-story="1"><span class="av" style="background-image:url(images/content/hl-matcha.webp)"></span>matcha</button>
+            <button type="button" data-story="0"><span class="av" style="background-image:url(images/content/hl-pastries.webp)"></span>fresh bakes</button>
+            <button type="button" data-story="2"><span class="av" style="background-image:url(images/content/hl-space.webp)"></span>the nook</button>
+            <button type="button" data-story="4"><span class="av" style="background-image:url(images/content/hl-collab.webp)"></span>collabs</button>
+            <button type="button" data-story="6"><span class="av" style="background-image:url(images/content/hl-class.webp)"></span>tea class</button>
           </div>
           <div class="pf-tabs"><span class="on"><svg><use href="#i-grid"/></svg></span><span><svg><use href="#i-reels"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M17 3l3 3-3 3M4 11V9a3 3 0 0 1 3-3h13M7 21l-3-3 3-3M20 13v2a3 3 0 0 1-3 3H4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><svg><use href="#i-tag"/></svg></span></div>
           <div class="grid">
-            <button type="button" data-slide="0" aria-label="Open" style="background-image:url(images/content/feed-1.webp)"><svg><use href="#i-pinned"/></svg></button>
+            <button type="button" data-reel="0" aria-label="Open" style="background-image:url(images/content/reel-mosu.webp)"><svg><use href="#i-pinned"/></svg></button>
+            <button type="button" data-slide="2" aria-label="Open" style="background-image:url(images/content/feed-3.webp)"><svg><use href="#i-pinned"/></svg></button>
             <button type="button" data-slide="4" aria-label="Open" style="background-image:url(images/content/feed-5.webp)"><svg><use href="#i-pinned"/></svg></button>
-            <button type="button" data-slide="5" aria-label="Open" style="background-image:url(images/content/feed-6.webp)"><svg><use href="#i-pinned"/></svg></button>
-            <button type="button" data-slide="2" aria-label="Open" style="background-image:url(images/content/feed-3.webp)"><svg><use href="#i-multi"/></svg></button>
-            <button type="button" data-reel="0" aria-label="Open" style="background-image:url(images/content/reel-mosu.webp)"><svg><use href="#i-reel-s"/></svg></button>
-            <button type="button" data-slide="3" aria-label="Open" style="background-image:url(images/content/feed-4.webp)"><svg><use href="#i-multi"/></svg></button>
+            <button type="button" data-slide="0" aria-label="Open" style="background-image:url(images/content/feed-1.webp)"><svg><use href="#i-multi"/></svg></button>
             <button type="button" data-slide="1" aria-label="Open" style="background-image:url(images/content/feed-2.webp)"></button>
+            <button type="button" data-slide="3" aria-label="Open" style="background-image:url(images/content/feed-4.webp)"></button>
+            <button type="button" data-slide="5" aria-label="Open" style="background-image:url(images/content/feed-6.webp)"></button>
             <button type="button" data-story="1" aria-label="Open" style="background-image:url(images/content/story-2.webp)"></button>
-            <button type="button" data-story="3" aria-label="Open" style="background-image:url(images/content/story-4.webp)"></button>
+            <button type="button" data-story="4" aria-label="Open" style="background-image:url(images/content/collab-1.webp)"></button>
           </div>
         </div>
         <div class="tab"><svg><use href="#i-home"/></svg><svg><use href="#i-search"/></svg><svg><use href="#i-add"/></svg><svg><use href="#i-reels"/></svg><span class="me" style="background-image:url(images/content/avatar.webp)"></span></div>
         <div class="isheet" id="isheet"><i></i><b id="ititle"></b><p id="itext"></p><button type="button" id="iclose">Close</button></div>
       </div></div>
-      <p class="hint">Tap a photo or a highlight. Collabs, Pilates and Class are my collab ideas.</p>
+      <p class="hint">Tap a photo or a highlight. Try “collabs” to see my collab ideas.</p>
     </div>
 
     <!-- POST -->
@@ -354,14 +366,17 @@ h1,h2,h3{line-height:1.08;margin:0;font-weight:600;letter-spacing:-.02em;text-wr
       <div class="ph"><div class="scr dk">
         <div class="sb"><span>9:41</span><span class="ic"><svg viewBox="0 0 18 11"><use href="#i-signal"/></svg><svg viewBox="0 0 16 11"><use href="#i-wifi"/></svg><svg viewBox="0 0 26 12"><use href="#i-bat"/></svg></span></div>
         <div class="st" id="st">
-          <div class="bars"><span></span><span></span><span></span><span></span></div>
+          <div class="bars"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
           <div class="sh"><span class="av" style="background-image:url(images/content/avatar.webp)"></span><b>mosu.teabar</b><small>2h</small><span class="sp"></span><svg><use href="#i-more"/></svg><svg><use href="#i-x"/></svg></div>
           <div class="sf on"><img src="images/content/story-1.webp" alt="Story: six photos in a grid" loading="lazy">
-            <button class="loc" id="loc" type="button" aria-label="Location: Mosu Tea Bar" style="top:31%"><svg><use href="#i-pin"/></svg><b>Mosu Tea Bar</b></button></div>
+            <button class="loc" id="loc" type="button" aria-label="Location: Mosu Tea Bar" style="top:31%"><svg viewBox="0 0 24 24"><path d="M12 2C8 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3-7-7-7zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2z" fill="#fff"/></svg><b>Mosu Tea Bar</b></button></div>
           <div class="sf"><img src="images/content/story-2.webp" alt="Story: today’s little cup of happiness, iced matcha latte" loading="lazy"></div>
-          <div class="sf"><img src="images/content/story-3.webp" alt="Story: three framed photos" loading="lazy"></div>
+          <div class="sf"><img src="images/content/story-3.webp" alt="Story: we are open, every day 9am to 7pm" loading="lazy"></div>
           <div class="sf"><img src="images/content/story-4.webp" alt="Story: matcha o’clock, with the cheesecake and latte labelled" loading="lazy">
             <div class="poll" id="poll" style="top:auto;bottom:10%"><p>first sip or first bite?</p><button type="button"><span>matcha latte</span><em>100%</em></button><button type="button"><span>cheesecake</span><em>0%</em></button></div></div>
+          <div class="sf"><img src="images/content/collab-1.webp" alt="Collab idea: matcha in bloom, with a local florist" loading="lazy"></div>
+          <div class="sf"><img src="images/content/collab-2.webp" alt="Collab idea: after class, matcha, with a pilates studio" loading="lazy"></div>
+          <div class="sf"><img src="images/content/collab-3.webp" alt="Idea: whisk your own, a Sunday matcha class" loading="lazy"></div>
           <button class="tap l" type="button" aria-label="Previous story"></button>
           <button class="tap r" type="button" aria-label="Next story"></button>
           <div class="sheet" id="sheet"><i></i><b>Mosu Tea Bar</b><small>Matcha bar · Medan</small><a href="https://www.google.com/maps/search/?api=1&amp;query=Mosu+Tea+Bar+Medan" target="_blank" rel="noopener">Open in Maps</a></div>
@@ -381,24 +396,18 @@ h1,h2,h3{line-height:1.08;margin:0;font-weight:600;letter-spacing:-.02em;text-wr
             <div class="rtop"><span>Reels</span><svg><use href="#i-cam"/></svg></div>
             <button class="snd" id="snd" type="button" aria-label="Turn sound on"><svg><use href="#i-mute"/></svg></button>
             <div class="rtrack" id="rt">
-              <div class="ri" data-t="Mosu Tea Bar" data-s="my review, edited by me">
+              <div class="ri" data-t="Mosu Tea Bar" data-s="a little matcha date">
                 <video src="images/content/reel-mosu.mp4" poster="images/content/reel-mosu.webp" playsinline loop muted preload="none"></video>
                 <span class="play"><svg><use href="#i-play"/></svg></span>
                 <div class="rside"><svg><use href="#i-heart"/></svg><svg><use href="#i-com"/></svg><svg><use href="#i-share"/></svg><svg><use href="#i-more"/></svg></div>
-                <div class="rinfo"><div class="u"><span class="av" style="background-image:url(images/content/avatar.webp)"></span>mosu.teabar<i>Follow</i></div><p>is it worth the hype? you tell us 🍵</p><small><svg><use href="#i-music"/></svg>Original audio</small></div>
+                <div class="rinfo"><div class="u"><span class="av" style="background-image:url(images/content/avatar.webp)"></span>mosu.teabar<i>Follow</i></div><p>come on a matcha date with me 🍵</p><small><svg><use href="#i-music"/></svg>Original audio</small></div>
               </div>
-              <div class="ri" data-t="Yamaoka Artisan Tea House" data-s="another tea house, same style">
-                <video src="images/content/reel-yamaoka.mp4" poster="images/content/reel-yamaoka.webp" playsinline loop muted preload="none"></video>
-                <span class="play"><svg><use href="#i-play"/></svg></span>
-                <div class="rside"><svg><use href="#i-heart"/></svg><svg><use href="#i-com"/></svg><svg><use href="#i-share"/></svg><svg><use href="#i-more"/></svg></div>
-                <div class="rinfo"><div class="u"><span class="av" style="background-image:url(images/content/reel-yamaoka.webp)"></span>Yamaoka Artisan Tea House</div><p>a slow tea moment, in 4 seconds</p><small><svg><use href="#i-music"/></svg>Original audio</small></div>
-              </div>
-            </div>
+                          </div>
           </div>
         </div>
         <div class="tab"><svg><use href="#i-home"/></svg><svg><use href="#i-search"/></svg><svg><use href="#i-add"/></svg><svg><use href="#i-reels"/></svg><span class="me" style="background-image:url(images/content/avatar.webp)"></span></div>
       </div></div>
-      <div class="rnav"><button type="button" id="rp" aria-label="Previous reel">‹</button><span id="rlab"></span><button type="button" id="rn" aria-label="Next reel">›</button></div>
+      <div class="rnav" style="display:none"><button type="button" id="rp">‹</button><span id="rlab"></span><button type="button" id="rn">›</button></div><p class="hint">Tap to play. Sound button on the right.</p>
     </div>
   </div>
   
@@ -408,21 +417,45 @@ h1,h2,h3{line-height:1.08;margin:0;font-weight:600;letter-spacing:-.02em;text-wr
 .more{background:var(--wood2);color:#f6ead8;padding:0 0 clamp(48px,6vw,80px)}
 .more h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
 .more .sub{color:#d6c1a6;margin:0 0 28px}
-.more .phones{grid-template-columns:repeat(2,minmax(0,262px));justify-content:center;gap:40px}
+
 @media(max-width:600px){.more .phones{grid-template-columns:1fr}}
 </style>
 <section class="more"><div class="wrap">
   <p class="k" style="color:#c4d99f">More reels</p>
-  <h2>Two more cafés I love</h2>
-  <p class="sub">Same eye, different vibe: a brownie date at Mula and books with vegan food at Socrates.</p>
+  <h2>More cafés I love</h2>
+  <p class="sub">A different edit for each place: calm for Yamaoka, playful for Mula, split screen for Socrates.</p>
   <div class="phones">
+      <div class="pcol">
+        <h3>Yamaoka · tea vlog</h3>
+        <div class="ph"><div class="scr dk"><div class="sb"><span>9:41</span><span class="ic"><svg viewBox="0 0 18 11"><use href="#i-signal"/></svg><svg viewBox="0 0 16 11"><use href="#i-wifi"/></svg><svg viewBox="0 0 26 12"><use href="#i-bat"/></svg></span></div>
+          <div class="body"><div class="rl"><div class="rtop"><span>Reels</span><svg><use href="#i-cam"/></svg></div>
+            <div class="ri xr"><video src="images/content/reel-yamaoka2.mp4" poster="images/content/reel-yamaoka2.webp" playsinline loop preload="none"></video><span class="play"><svg><use href="#i-play"/></svg></span>
+              <div class="rside"><svg><use href="#i-heart"/></svg><svg><use href="#i-com"/></svg><svg><use href="#i-share"/></svg><svg><use href="#i-more"/></svg></div>
+              <div class="rinfo"><p>sunday at the tea house 🍵</p><small><svg><use href="#i-music"/></svg>Original audio</small></div></div>
+          </div></div>
+          <div class="tab"><svg><use href="#i-home"/></svg><svg><use href="#i-search"/></svg><svg><use href="#i-add"/></svg><svg><use href="#i-reels"/></svg><svg><use href="#i-tag"/></svg></div>
+        </div></div>
+        <p class="hint">Tap to play, with sound.</p>
+      </div>
+      <div class="pcol">
+        <h3>Yamaoka · quick edit</h3>
+        <div class="ph"><div class="scr dk"><div class="sb"><span>9:41</span><span class="ic"><svg viewBox="0 0 18 11"><use href="#i-signal"/></svg><svg viewBox="0 0 16 11"><use href="#i-wifi"/></svg><svg viewBox="0 0 26 12"><use href="#i-bat"/></svg></span></div>
+          <div class="body"><div class="rl"><div class="rtop"><span>Reels</span><svg><use href="#i-cam"/></svg></div>
+            <div class="ri xr"><video src="images/content/reel-yamaoka.mp4" poster="images/content/reel-yamaoka.webp" playsinline loop preload="none"></video><span class="play"><svg><use href="#i-play"/></svg></span>
+              <div class="rside"><svg><use href="#i-heart"/></svg><svg><use href="#i-com"/></svg><svg><use href="#i-share"/></svg><svg><use href="#i-more"/></svg></div>
+              <div class="rinfo"><p>a slow tea moment</p><small><svg><use href="#i-music"/></svg>Original audio</small></div></div>
+          </div></div>
+          <div class="tab"><svg><use href="#i-home"/></svg><svg><use href="#i-search"/></svg><svg><use href="#i-add"/></svg><svg><use href="#i-reels"/></svg><svg><use href="#i-tag"/></svg></div>
+        </div></div>
+        <p class="hint">Tap to play, with sound.</p>
+      </div>
       <div class="pcol">
         <h3>Mula</h3>
         <div class="ph"><div class="scr dk"><div class="sb"><span>9:41</span><span class="ic"><svg viewBox="0 0 18 11"><use href="#i-signal"/></svg><svg viewBox="0 0 16 11"><use href="#i-wifi"/></svg><svg viewBox="0 0 26 12"><use href="#i-bat"/></svg></span></div>
           <div class="body"><div class="rl"><div class="rtop"><span>Reels</span><svg><use href="#i-cam"/></svg></div>
             <div class="ri xr"><video src="images/content/reel-mula.mp4" poster="images/content/reel-mula.webp" playsinline loop preload="none"></video><span class="play"><svg><use href="#i-play"/></svg></span>
               <div class="rside"><svg><use href="#i-heart"/></svg><svg><use href="#i-com"/></svg><svg><use href="#i-share"/></svg><svg><use href="#i-more"/></svg></div>
-              <div class="rinfo"><p>brownie date, no regrets 🍫</p><small><svg><use href="#i-music"/></svg>Original audio</small></div></div>
+              <div class="rinfo"><p>POV: mochi on your brownie 🍫</p><small><svg><use href="#i-music"/></svg>Original audio</small></div></div>
           </div></div>
           <div class="tab"><svg><use href="#i-home"/></svg><svg><use href="#i-search"/></svg><svg><use href="#i-add"/></svg><svg><use href="#i-reels"/></svg><svg><use href="#i-tag"/></svg></div>
         </div></div>
@@ -434,14 +467,14 @@ h1,h2,h3{line-height:1.08;margin:0;font-weight:600;letter-spacing:-.02em;text-wr
           <div class="body"><div class="rl"><div class="rtop"><span>Reels</span><svg><use href="#i-cam"/></svg></div>
             <div class="ri xr"><video src="images/content/reel-socrates.mp4" poster="images/content/reel-socrates.webp" playsinline loop preload="none"></video><span class="play"><svg><use href="#i-play"/></svg></span>
               <div class="rside"><svg><use href="#i-heart"/></svg><svg><use href="#i-com"/></svg><svg><use href="#i-share"/></svg><svg><use href="#i-more"/></svg></div>
-              <div class="rinfo"><p>a vegan cafe full of books 📚</p><small><svg><use href="#i-music"/></svg>Original audio</small></div></div>
+              <div class="rinfo"><p>books, soup and good walls 📚</p><small><svg><use href="#i-music"/></svg>Original audio</small></div></div>
           </div></div>
           <div class="tab"><svg><use href="#i-home"/></svg><svg><use href="#i-search"/></svg><svg><use href="#i-add"/></svg><svg><use href="#i-reels"/></svg><svg><use href="#i-tag"/></svg></div>
         </div></div>
         <p class="hint">Tap to play, with sound.</p>
       </div>
   </div>
-  <p class="note">Personal projects. I’m not working with Mosu Tea Bar, Mula, Socrates Vegan or Yamaoka Artisan Tea House, and the collabs are only ideas.</p>
+  <p class="note">Personal projects. I’m not working with Mosu Tea Bar, Yamaoka Artisan Tea House, Mula or Socrates Vegan, and the collabs are only ideas.</p>
 </div></section>
 
 <style>
