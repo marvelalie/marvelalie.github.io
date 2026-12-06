@@ -401,7 +401,47 @@ h1,h2,h3{line-height:1.08;margin:0;font-weight:600;letter-spacing:-.02em;text-wr
       <div class="rnav"><button type="button" id="rp" aria-label="Previous reel">‹</button><span id="rlab"></span><button type="button" id="rn" aria-label="Next reel">›</button></div>
     </div>
   </div>
-  <p class="note">A personal project. I’m not working with Mosu Tea Bar or Yamaoka Artisan Tea House, and the collabs are only ideas.</p>
+  
+</div></section>
+
+<style>
+.more{background:var(--wood2);color:#f6ead8;padding:0 0 clamp(48px,6vw,80px)}
+.more h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+.more .sub{color:#d6c1a6;margin:0 0 28px}
+.more .phones{grid-template-columns:repeat(2,minmax(0,262px));justify-content:center;gap:40px}
+@media(max-width:600px){.more .phones{grid-template-columns:1fr}}
+</style>
+<section class="more"><div class="wrap">
+  <p class="k" style="color:#c4d99f">More reels</p>
+  <h2>Two more cafés I love</h2>
+  <p class="sub">Same eye, different vibe: a brownie date at Mula and books with vegan food at Socrates.</p>
+  <div class="phones">
+      <div class="pcol">
+        <h3>Mula</h3>
+        <div class="ph"><div class="scr dk"><div class="sb"><span>9:41</span><span class="ic"><svg viewBox="0 0 18 11"><use href="#i-signal"/></svg><svg viewBox="0 0 16 11"><use href="#i-wifi"/></svg><svg viewBox="0 0 26 12"><use href="#i-bat"/></svg></span></div>
+          <div class="body"><div class="rl"><div class="rtop"><span>Reels</span><svg><use href="#i-cam"/></svg></div>
+            <div class="ri xr"><video src="images/content/reel-mula.mp4" poster="images/content/reel-mula.webp" playsinline loop preload="none"></video><span class="play"><svg><use href="#i-play"/></svg></span>
+              <div class="rside"><svg><use href="#i-heart"/></svg><svg><use href="#i-com"/></svg><svg><use href="#i-share"/></svg><svg><use href="#i-more"/></svg></div>
+              <div class="rinfo"><p>brownie date, no regrets 🍫</p><small><svg><use href="#i-music"/></svg>Original audio</small></div></div>
+          </div></div>
+          <div class="tab"><svg><use href="#i-home"/></svg><svg><use href="#i-search"/></svg><svg><use href="#i-add"/></svg><svg><use href="#i-reels"/></svg><svg><use href="#i-tag"/></svg></div>
+        </div></div>
+        <p class="hint">Tap to play, with sound.</p>
+      </div>
+      <div class="pcol">
+        <h3>Socrates Vegan</h3>
+        <div class="ph"><div class="scr dk"><div class="sb"><span>9:41</span><span class="ic"><svg viewBox="0 0 18 11"><use href="#i-signal"/></svg><svg viewBox="0 0 16 11"><use href="#i-wifi"/></svg><svg viewBox="0 0 26 12"><use href="#i-bat"/></svg></span></div>
+          <div class="body"><div class="rl"><div class="rtop"><span>Reels</span><svg><use href="#i-cam"/></svg></div>
+            <div class="ri xr"><video src="images/content/reel-socrates.mp4" poster="images/content/reel-socrates.webp" playsinline loop preload="none"></video><span class="play"><svg><use href="#i-play"/></svg></span>
+              <div class="rside"><svg><use href="#i-heart"/></svg><svg><use href="#i-com"/></svg><svg><use href="#i-share"/></svg><svg><use href="#i-more"/></svg></div>
+              <div class="rinfo"><p>a vegan cafe full of books 📚</p><small><svg><use href="#i-music"/></svg>Original audio</small></div></div>
+          </div></div>
+          <div class="tab"><svg><use href="#i-home"/></svg><svg><use href="#i-search"/></svg><svg><use href="#i-add"/></svg><svg><use href="#i-reels"/></svg><svg><use href="#i-tag"/></svg></div>
+        </div></div>
+        <p class="hint">Tap to play, with sound.</p>
+      </div>
+  </div>
+  <p class="note">Personal projects. I’m not working with Mosu Tea Bar, Mula, Socrates Vegan or Yamaoka Artisan Tea House, and the collabs are only ideas.</p>
 </div></section>
 
 <style>
@@ -467,6 +507,7 @@ h1,h2,h3{line-height:1.08;margin:0;font-weight:600;letter-spacing:-.02em;text-wr
   const isheet = $('isheet');
   document.querySelectorAll('[data-idea]').forEach(b => b.onclick = () => { const t = ideas[b.dataset.idea]; $('ititle').textContent = t[0]; $('itext').textContent = t[1]; isheet.classList.add('open'); });
   $('iclose').onclick = () => isheet.classList.remove('open');
+  document.querySelectorAll('.xr video').forEach(v => v.onclick = () => { const it = v.parentElement; if (v.paused) { vids.forEach(x => x.pause()); document.querySelectorAll('.xr video').forEach(x => { if (x !== v) { x.pause(); x.parentElement.classList.remove('on'); } }); const p = v.play(); if (p) p.catch(() => {}); it.classList.add('on'); } else { v.pause(); it.classList.remove('on'); } });
   // profile: tiles and highlights open the other phones
   const flashCol = el => { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); };
   document.querySelectorAll('[data-slide]').forEach(b => b.onclick = () => { go(+b.dataset.slide, false); upd(); if (innerWidth < 1100) flashCol(car.closest('.pcol')); });
