@@ -299,12 +299,19 @@ h1,h2,h3{line-height:1.08;margin:0;font-weight:600;letter-spacing:-.02em;text-wr
 .k1 span{font-size:15px;flex:1}
 .k1 em{font:13.5px 'Courier Prime',monospace;font-style:normal;background:#fdf3c4;color:#5a4a1e;padding:3px 9px;border-radius:3px;align-self:flex-start}
 .road{font-family:inherit;color:var(--ink)}
+.kpi{grid-template-columns:repeat(4,minmax(0,1fr))}
+.aw-h{font:400 46px/1 'Pinyon Script',cursive;text-align:center;margin:48px 0 6px;color:var(--matcha-d)}
+.aw-sub{text-align:center;color:var(--soft);margin:0 auto 22px;max-width:52ch}
+.aw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.aw1 .tag-t{align-self:flex-start;flex:none}
+.aw1:first-child{grid-column:span 2;background:#eef3e4}
+@media(max-width:520px){.aw1:first-child{grid-column:auto}}
 .chap{position:sticky;top:62px;z-index:20;background:rgba(246,239,228,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .chap .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
 .chap a{flex:none;font:14px 'Courier Prime',monospace;color:var(--ink);text-decoration:none;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:#fff}
 .chap a:hover{background:#fdf3c4}
-@media(max-width:820px){.kpi{grid-template-columns:1fr 1fr}.ev{grid-template-columns:1fr}.ev img{max-width:220px}}
-@media(max-width:520px){.kpi{grid-template-columns:1fr}}
+@media(max-width:820px){.kpi,.aw{grid-template-columns:1fr 1fr}.ev{grid-template-columns:1fr}.ev img{max-width:220px}}
+@media(max-width:520px){.kpi,.aw{grid-template-columns:1fr}}
 </style>
 <nav class="chap" aria-label="Case study chapters"><div class="wrap"><a href="#plan">01 the plan</a><a href="#brand">02 brand book</a><a href="#work">03 instagram</a><a href="#activation">04 brand activation</a><a href="#calendar">05 content calendar</a><a href="#measure">06 how I’d measure it</a></div></nav>
 <section class="case" id="plan"><div class="wrap">
@@ -501,7 +508,7 @@ h1,h2,h3{line-height:1.08;margin:0;font-weight:600;letter-spacing:-.02em;text-wr
   
 </div></section>
 <section class="case" id="activation"><div class="wrap">
-  <div class="ch-h"><span class="ch-n" style="color:var(--soft)">04</span><span class="scrp" style="color:var(--matcha-d)">Brand</span><span class="caps" style="color:var(--ink)">activation</span><p style="color:var(--soft)">Three ways to meet new people outside Instagram, each one made to create content too.</p></div>
+  <div class="ch-h"><span class="ch-n" style="color:var(--soft)">04</span><span class="scrp" style="color:var(--matcha-d)">Brand</span><span class="caps" style="color:var(--ink)">activation</span><p style="color:var(--soft)">Three bigger events to meet new people outside Instagram, plus small things that run every week.</p></div>
   <div class="acts3">
     <article class="ev"><img src="images/content/collab-1.webp?v=17" alt="Collab poster: matcha in bloom" loading="lazy"><div><span class="tag-t">pop-up · with a local florist</span><h4>Matcha in bloom</h4>
       <p><b>Goal:</b> reach people who love flowers and pretty things, and get them to visit on a weekday.</p>
@@ -515,6 +522,16 @@ h1,h2,h3{line-height:1.08;margin:0;font-weight:600;letter-spacing:-.02em;text-wr
       <p><b>Goal:</b> let new people taste Mosu’s matcha and follow the account.</p>
       <p><b>How it works:</b> a small stand at a weekend bazaar with a “whisk your own matcha” corner. Follow @mosu.teabar to get a voucher for your next visit.</p>
       <p><b>Content:</b> close-up videos of people whisking, a “first time trying matcha” reel, and reposts from visitors.</p></div></article>
+  </div>
+
+  <h3 class="aw-h">Always-on</h3>
+  <p class="aw-sub">Small things that run every week, so people keep finding Mosu between the big events.</p>
+  <div class="aw">
+    <div class="k1 aw1"><span class="tag-t">students</span><b>After-school matcha</b><span>Mosu is very close to schools, so students are the easiest new crowd. Show your student card on weekdays for a small discount or a free topping, and partner with student groups for their meetings.</span></div>
+    <div class="k1 aw1"><span class="tag-t">food accounts</span><b>Tasting afternoon</b><span>Invite 5–10 small Medan food and café accounts for a free drink and cake. No paid posts, just a nice afternoon they want to share.</span></div>
+    <div class="k1 aw1"><span class="tag-t">google maps</span><b>Reviews &amp; stamp card</b><span>Many people find cafés by searching “matcha Medan” on Google Maps. A card on each table: leave a review, get a stamp. Five stamps, one free matcha.</span></div>
+    <div class="k1 aw1"><span class="tag-t">tiktok</span><b>Not only Instagram</b><span>People search TikTok for “cafe Medan” too. Every reel also goes on TikTok, with Medan in the caption.</span></div>
+    <div class="k1 aw1"><span class="tag-t">seasonal menu</span><b>Imlek &amp; Ramadan</b><span>Both are big in Medan. A limited Imlek drink and a Ramadan buka puasa set give people a reason to visit, and a reason to post.</span></div>
   </div>
 </div></section>
 <section class="case alt" id="calendar"><div class="wrap">
@@ -561,6 +578,8 @@ h1,h2,h3{line-height:1.08;margin:0;font-weight:600;letter-spacing:-.02em;text-wr
     <div class="k1"><b>Counter code</b><span>Say “slow day” at the counter. Counts people who came because of Instagram.</span><em>Goal: 50 uses a month</em></div>
     <div class="k1"><b>Weekday visits</b><span>The real goal. Compare weekday sales before and after.</span><em>Goal: +15% in 3 months</em></div>
     <div class="k1"><b>Event follows</b><span>New followers in the week of each activation.</span><em>Goal: +150 per event</em></div>
+    <div class="k1"><b>Student promo</b><span>How many student cards are shown at the counter each month.</span><em>Goal: 100 a month</em></div>
+    <div class="k1"><b>Google reviews</b><span>New reviews from the stamp card, so Mosu shows up higher on Maps.</span><em>Goal: +40 in 3 months</em></div>
   </div>
   <div class="n-card road"><b>Every month I’d check</b><ul><li>Which posts got the most saves and shares, then make more like them.</li><li>Which collab brought the most counter codes.</li><li>What people ask in DMs and comments, and turn it into content.</li></ul></div>
 </div></section>
