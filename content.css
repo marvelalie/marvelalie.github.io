@@ -116,3 +116,17 @@
 .ct-phone :focus-visible, .rl-nav :focus-visible { outline: 3px solid var(--indigo, #4f46e5); outline-offset: 2px; }
 .ct-note { font-size: .8rem; color: #6b6880; margin: 22px 0 0; }
 @media (prefers-reduced-motion: reduce) { .ct-phone *, .ct-phone *::before { animation: none !important; transition: none !important; } }
+
+/* Mosu colours: the phones sit on a dark wood table */
+.ct-phones { background: linear-gradient(180deg, #5a3a26, #3f2819); border-radius: 18px; padding: 30px 24px 26px; margin-left: -6px; margin-right: -6px; box-shadow: inset 0 1px 0 rgba(255,255,255,.08); }
+.ct-col > .programme-k { color: #f3e6d2 !important; }
+.ct-hint { color: #d9c5ab; }
+.rl-nav button { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.25); color: #f3e6d2; }
+.rl-nav button:hover { border-color: #f3e6d2; color: #fff; }
+.rl-label { color: #d9c5ab; }
+.rl-label b { color: #fff; }
+.ct-phone { box-shadow: 0 30px 50px -22px rgba(0,0,0,.75); }
+.ct.proj::before { background: linear-gradient(90deg, #5a3a26, #8aa05a) !important; }
+.ct .kw li { background: #f3ebe0 !important; color: #5a3a26 !important; }
+.ct .kw li:hover { background: #5a3a26 !important; color: #fff !important; }
+@media (max-width: 900px) { .ct-phones { padding: 26px 14px; } }
