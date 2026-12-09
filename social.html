@@ -577,7 +577,7 @@ h1,h2,h3{line-height:1.08;margin:0;font-weight:600;letter-spacing:-.02em;text-wr
             <button class="snd" id="snd" type="button" aria-label="Turn sound on"><svg><use href="#i-mute"/></svg></button>
             <div class="rtrack" id="rt">
               <div class="ri" data-t="Mosu Tea Bar" data-s="mosu pairs, ep. 01">
-                <video src="images/content/reel-pair.mp4?v=73" poster="images/content/th/reel-pair.webp?v=74" playsinline loop muted preload="none"></video>
+                <video src="images/content/reel-pair.mp4?v=73" poster="images/content/th/reel-pair.webp?v=74" playsinline loop muted autoplay preload="none"></video>
                 <span class="play"><svg><use href="#i-play"/></svg></span>
                 <div class="rside"><svg><use href="#i-heart"/></svg><svg><use href="#i-com"/></svg><svg><use href="#i-share"/></svg><svg><use href="#i-more"/></svg></div>
                 <div class="rinfo"><div class="u"><span class="av" style="background-image:url(images/content/th/avatar.webp?v=74)"></span>mosu.teabar<i>Follow</i></div><p>new pair 🍵 iced matcha latte × midori cheesecake</p><small><svg><use href="#i-music"/></svg>Original audio</small></div>
@@ -818,6 +818,7 @@ h1,h2,h3{line-height:1.08;margin:0;font-weight:600;letter-spacing:-.02em;text-wr
   const rt = $('rt'), items = rt.querySelectorAll('.ri'), vids = [...items].map(i => i.querySelector('video')), lab = $('rlab'), snd = $('snd');
   let ri = 0, muted = true;
   const stop = ex => vids.forEach((v, j) => { if (j !== ex) { v.pause(); items[j].classList.remove('on'); } });
+  vids.forEach((v, j) => { v.addEventListener('play', () => items[j].classList.add('on')); v.addEventListener('pause', () => items[j].classList.remove('on')); });
   vids.forEach((v, j) => v.onclick = () => { if (v.paused) { stop(j); v.muted = muted; const p = v.play(); if (p) p.catch(() => {}); items[j].classList.add('on'); } else { v.pause(); items[j].classList.remove('on'); } });
   const setLab = () => { lab.innerHTML = ''; const b = document.createElement('b'); b.textContent = items[ri].dataset.t; lab.append(b, items[ri].dataset.s + ' · ' + (ri + 1) + '/' + items.length); };
   rt.addEventListener('scroll', () => { const i = Math.round(rt.scrollLeft / rt.clientWidth); if (i !== ri) { ri = i; stop(-1); setLab(); } }, { passive: true });
@@ -982,7 +983,7 @@ html{scroll-behavior:smooth}
  document.querySelectorAll('.mkt b').forEach(b=>{const m=b.textContent.match(/^(\d+)%$/);if(!m||!io)return;const n=+m[1];b.textContent='0%';const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){o.disconnect();const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1100);b.textContent=Math.round(n*(1-Math.pow(1-k,3)))+'%';if(k<1)requestAnimationFrame(f);};requestAnimationFrame(f);}});o.observe(b);});
  // videos play only when on screen
  const vs=document.querySelectorAll('video[autoplay]');
- if(io){const vo=new IntersectionObserver(es=>es.forEach(x=>{const v=x.target;if(x.isIntersecting){v.preload='auto';const p=v.play();if(p&&p.catch)p.catch(()=>{});}else v.pause();}),{threshold:.25});vs.forEach(v=>{v.removeAttribute('autoplay');vo.observe(v);});}
+ if(io){const vo=new IntersectionObserver(es=>es.forEach(x=>{const v=x.target;if(x.isIntersecting){v.preload='auto';const p=v.play();if(p&&p.catch)p.catch(()=>{});}else v.pause();}),{threshold:.25});const warm=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){const w=x.target;w.preload='auto';if(w.paused&&w.readyState===0)w.load();warm.unobserve(x.target);}}),{rootMargin:'600px 0px'});vs.forEach(v=>warm.observe(v));vs.forEach(v=>{v.removeAttribute('autoplay');vo.observe(v);});}
  // scroll progress bar
  const bar=document.createElement('div');bar.className='prog';document.body.appendChild(bar);
  let tk=false;const up=()=>{const h=document.documentElement;bar.style.transform='scaleX('+(h.scrollTop/(h.scrollHeight-h.clientHeight||1))+')';tk=false;};
