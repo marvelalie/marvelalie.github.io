@@ -19,6 +19,7 @@
 <link rel="preload" href="fonts/inter-tight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css?v=24">
 <link rel="stylesheet" href="content.css?v=6">
+<style>.tk-platforms .tkp{font-style:normal;white-space:nowrap;display:inline-flex;align-items:center;gap:6px;margin-right:10px}.tk-platforms .tkp svg{margin:0!important}</style>
 <style>@media(max-width:860px){.job-body:has(.launch-film){grid-template-columns:minmax(0,1fr)!important;row-gap:26px!important}.job-body:has(.launch-film) .launch-film{grid-column:1!important;margin-top:0!important}.launch-film .lh-card{max-width:none}}</style>
 <script>(function(){var d=document.documentElement,done=false;function go(){if(done)return;done=true;requestAnimationFrame(function(){requestAnimationFrame(function(){d.classList.add('hero-go');});});}
 if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{window.addEventListener('load',go);}setTimeout(go,700);})();</script>
@@ -448,7 +449,7 @@ if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{win
         <div class="tk-group"><p class="tk-k">Marketing &amp; SEO</p><ul><li><svg><use href="#si-hubspot"/></svg>HubSpot</li><li><svg><use href="#t-semrush"/></svg>Semrush</li><li><svg><use href="#t-search"/></svg>Google Search Console</li><li><svg><use href="#t-pin"/></svg>Google Business Profile</li></ul></div>
         <div class="tk-group"><p class="tk-k">Data &amp; reporting</p><ul><li><svg><use href="#si-googleanalytics"/></svg>Google Analytics 4</li><li><svg><use href="#t-excel"/></svg>Excel</li><li><svg><use href="#t-ppt"/></svg>PowerPoint</li></ul></div>
       </div>
-      <p class="tk-platforms"><span>Platforms</span><svg><use href="#si-instagram"/></svg>Instagram <svg><use href="#si-tiktok"/></svg>TikTok <svg><use href="#si-linkedin"/></svg>LinkedIn</p>
+      <p class="tk-platforms"><span>Platforms</span><i class="tkp"><svg><use href="#si-instagram"/></svg>Instagram</i> <i class="tkp"><svg><use href="#si-tiktok"/></svg>TikTok</i> <i class="tkp"><svg><use href="#si-linkedin"/></svg>LinkedIn</i></p>
     </div>
   </section>
 
@@ -481,7 +482,7 @@ if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go);}else{win
   (function () {
     var btn = document.querySelector('.menu-btn'), nav = document.getElementById('nav');
     btn.addEventListener('click', function () {
-      var open = nav.classList.toggle('pow-open');
+      var open = nav.classList.toggle('open');
       btn.setAttribute('aria-expanded', open);
     });
     document.querySelectorAll('#menu a').forEach(function (a) {
