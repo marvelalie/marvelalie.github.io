@@ -1091,8 +1091,10 @@ document.querySelectorAll('.btn').forEach(b=>{b.addEventListener('mousemove',e=>
 .hero .stack>img{position:static!important;width:100%!important;height:auto!important;aspect-ratio:9/16;object-fit:cover;border-radius:12px;transform:none!important;translate:none!important;rotate:none!important;inset:auto!important;margin:0!important;animation:none!important;box-shadow:0 10px 22px -14px rgba(43,29,20,.5)}
 .hero .stack>img:nth-child(1){rotate:-3deg!important;margin-top:14px!important}.hero .stack>img:nth-child(3){rotate:3deg!important;margin-top:14px!important}
 .seg dl{grid-template-columns:1fr!important;row-gap:0!important}
-.seg dt{border-bottom:0!important;padding-bottom:2px!important;margin-top:12px}
-.seg dd{padding-top:0!important}
+.seg dt,.seg dd{border:0!important}
+.seg dt{padding:12px 0 4px!important;margin:0!important;border-top:1px dashed var(--line)!important}
+.seg dt:first-of-type{border-top:0!important;padding-top:4px!important}
+.seg dd{padding:0 0 12px!important;margin:0!important}
 .pm{overflow-x:auto}.pm-svg{min-width:620px}
 .bb-fgrid figcaption b{font-size:24px!important;white-space:nowrap}.bb-fgrid figcaption,.bb-fgrid figcaption *{min-width:0}.bb-fgrid figcaption span,.bb-fgrid figcaption small,.bb-fgrid figcaption i{font-size:9.5px!important;letter-spacing:.08em!important;white-space:nowrap}
 .n-t td:nth-child(2){min-width:150px}
