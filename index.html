@@ -19,6 +19,10 @@
 <link rel="preload" href="fonts/inter-tight-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css?v=24">
 <link rel="stylesheet" href="content.css?v=6">
+<style>@media (hover:none),(max-width:860px){.dg-scroll{overflow:hidden!important;touch-action:pan-y;pointer-events:none}.dg-scroll img{animation:dgpan 26s ease-in-out infinite alternate}}
+.car-track{overflow-y:hidden!important}
+@keyframes dgpan{0%,8%{transform:translateY(0)}92%,100%{transform:translateY(var(--dgd,0px))}}
+@media (prefers-reduced-motion:reduce){.dg-scroll img{animation:none!important}}</style>
 <style>.tk-platforms .tkp{font-style:normal;white-space:nowrap;display:inline-flex;align-items:center;gap:6px;margin-right:10px}.tk-platforms .tkp svg{margin:0!important}</style>
 <style>@media(max-width:860px){.job-body:has(.launch-film){grid-template-columns:minmax(0,1fr)!important;row-gap:26px!important}.job-body:has(.launch-film) .launch-film{grid-column:1!important;margin-top:0!important}.launch-film .lh-card{max-width:none}}</style>
 <script>(function(){var d=document.documentElement,done=false;function go(){if(done)return;done=true;requestAnimationFrame(function(){requestAnimationFrame(function(){d.classList.add('hero-go');});});}
@@ -689,5 +693,6 @@ window.addEventListener('load',function(){var go=function(){document.querySelect
 (function(){var c=document.querySelector('.contact');if(!c)return;var top=document.querySelector('.foot-top');if(top)top.addEventListener('click',function(e){e.preventDefault();scrollTo({top:0,behavior:'smooth'});});
 if(!('IntersectionObserver' in window))return;new IntersectionObserver(function(es){es.forEach(function(e){c.classList.toggle('in-view',e.isIntersecting);});},{threshold:.25}).observe(c);})();
 </script>
+<script>(function(){function f(){document.querySelectorAll('.dg-scroll').forEach(function(b){var i=b.querySelector('img');if(i)b.style.setProperty('--dgd',-(Math.max(0,i.offsetHeight-b.clientHeight))+'px');});}addEventListener('load',f);addEventListener('resize',f);})();</script>
 </body>
 </html>
